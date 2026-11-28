@@ -24,3 +24,15 @@ python3 tools/diagram/gen_c4.py Task1
 python3 tools/diagram/gen_matrix.py Task1
 python3 tools/diagram/render.py Task1/*.drawio
 ```
+
+## Task 2: domain map and data flow diagrams
+
+`dfd_lib.py` is a small builder for Gane-Sarson data flow diagrams (external entities, processes, stores,
+flows, boundaries, callout notes, off-page connectors). `gen_domains.py` draws the context map of the domains;
+`gen_dfd.py` writes one draw.io file with five pages: level 0 and one level 1 page per business scenario.
+
+```bash
+python3 tools/diagram/gen_domains.py Task2
+python3 tools/diagram/gen_dfd.py Task2
+python3 tools/diagram/render.py Task2/*.drawio
+```
