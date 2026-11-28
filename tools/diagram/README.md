@@ -36,3 +36,16 @@ python3 tools/diagram/gen_domains.py Task2
 python3 tools/diagram/gen_dfd.py Task2
 python3 tools/diagram/render.py Task2/*.drawio
 ```
+
+## Task 3: technology radar and roadmap
+
+`gen_radar.py` draws the technology radar (four quadrants, four rings; blips are data in the script, the polar
+layout is computed). `gen_radar_table.py` writes the blip register table into `Task3/01-tech-radar.md` from the
+same list, so numbers on the picture and in the table always match. `gen_roadmap.py` draws the swimlane roadmap
+from the list of stages.
+
+```bash
+python3 tools/diagram/gen_radar_table.py Task3   # also regenerates the radar .drawio
+python3 tools/diagram/gen_roadmap.py Task3
+python3 tools/diagram/render.py Task3/*.drawio
+```

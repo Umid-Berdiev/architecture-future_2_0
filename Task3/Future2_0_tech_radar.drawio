@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device" pages="1">
+ <diagram name="radar" id="radar">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+   <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="radar-1" value="&lt;b&gt;Технологический радар «Будущего 2.0» — текущие технологии и предлагаемые изменения&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=16;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="20" y="10" width="1700" height="30" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-2" value="&lt;i&gt;Кольца: Adopt — используем / внедряем в целевой архитектуре; Trial — пилотируем в одном домене; Assess — изучаем, решение позже; Hold — не развиваем, выводим. Круг — технология уже в ландшафте, треугольник — предлагаемая. Цифра — номер в реестре 01-tech-radar.md; метки S1…S6 — бизнес-сценарии из Задания 1.&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="20" y="40" width="1700" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-3" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#BBBBBB;strokeWidth=1.2;" vertex="1" parent="1">
+     <mxGeometry x="50" y="140" width="900" height="900" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-4" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#BBBBBB;strokeWidth=1.2;" vertex="1" parent="1">
+     <mxGeometry x="130" y="220" width="740" height="740" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-5" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#BBBBBB;strokeWidth=1.2;" vertex="1" parent="1">
+     <mxGeometry x="215" y="305" width="570" height="570" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-6" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#BBBBBB;strokeWidth=1.2;" vertex="1" parent="1">
+     <mxGeometry x="315" y="405" width="370" height="370" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-7" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="50" y="590" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-8" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="950" y="590" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-9" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="500" y="140" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-10" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="500" y="1040" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-11" value="" style="endArrow=none;html=1;strokeColor=#BBBBBB;strokeWidth=1.2;" edge="1" parent="1" source="radar-7" target="radar-8">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-12" value="" style="endArrow=none;html=1;strokeColor=#BBBBBB;strokeWidth=1.2;" edge="1" parent="1" source="radar-9" target="radar-10">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-13" value="&lt;b&gt;Adopt&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#2E8B57;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="502" y="491" width="50" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-14" value="&lt;b&gt;Trial&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#1F77B4;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="502" y="348" width="50" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-15" value="&lt;b&gt;Assess&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#B38F00;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="502" y="256" width="50" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-16" value="&lt;b&gt;Hold&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#7F7F7F;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="502" y="173" width="50" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-17" value="Языки и фреймворки" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="40" y="110" width="300" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-18" value="Платформы и инфраструктура" style="text;html=1;align=right;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="660" y="110" width="300" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-19" value="Методологии и практики" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="40" y="1046" width="300" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-20" value="Данные и аналитика" style="text;html=1;align=right;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="660" y="1046" width="300" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-21" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="469" y="507" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-22" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="431" y="466" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-23" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="379" y="443" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-24" value="4" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="430" y="531" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-25" value="5" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="376" y="521" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-26" value="6" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="320" y="533" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-27" value="7" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="332" y="422" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-28" value="8" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="265" y="355" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-29" value="9" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="345" y="206" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-30" value="10" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="187" y="277" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-31" value="11" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="116" y="435" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-32" value="12" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="560" y="561" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-33" value="13" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="605" y="533" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-34" value="14" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="640" y="494" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-35" value="15" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="547" y="533" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-36" value="16" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="577" y="489" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-37" value="17" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="593" y="439" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-38" value="18" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="524" y="513" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-39" value="19" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="533" y="461" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-40" value="20" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="527" y="409" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-41" value="21" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="693" y="499" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-42" value="22" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="668" y="398" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-43" value="23" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="567" y="373" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-44" value="24" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="768" y="435" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-45" value="25" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="644" y="271" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-46" value="26" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="843" y="397" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-47" value="27" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="681" y="198" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-48" value="28" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="505" y="650" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-49" value="29" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="536" y="694" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-50" value="30" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="579" y="726" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-51" value="31" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="536" y="634" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-52" value="32" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="584" y="660" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-53" value="33" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="636" y="669" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-54" value="34" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="556" y="606" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-55" value="35" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="610" y="607" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-56" value="36" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="588" y="774" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-57" value="37" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="715" y="694" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-58" value="38" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="585" y="877" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-59" value="39" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="690" y="857" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-60" value="40" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="743" y="763" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-61" value="41" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="816" y="684" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-62" value="42" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="669" y="933" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-63" value="43" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="868" y="771" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-64" value="44" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="416" y="595" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-65" value="45" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="372" y="626" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-66" value="46" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="340" y="669" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-67" value="47" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="432" y="626" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-68" value="48" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="406" y="674" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-69" value="49" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="397" y="726" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-70" value="50" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="460" y="646" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-71" value="51" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="459" y="700" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-72" value="52" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="279" y="646" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-73" value="53" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="282" y="728" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-74" value="54" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="359" y="756" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-75" value="55" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="409" y="821" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-76" value="56" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#B38F00;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=8;fontStyle=1;spacingTop=6;" vertex="1" parent="1">
+     <mxGeometry x="265" y="801" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-77" value="57" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="116" y="721" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-78" value="58" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="187" y="879" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-79" value="59" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7F7F7F;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="345" y="950" width="24" height="24" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-80" value="&lt;font style='font-size:12px'&gt;&lt;b&gt;Языки и фреймворки&lt;/b&gt;&lt;/font&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#2E8B57'&gt;Adopt&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;1&lt;/b&gt; ● Go — финтех-сервисы &lt;font color='#777777'&gt;· S2&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;2&lt;/b&gt; ● Java / Spring Boot — финтех, адаптеры, Data API &lt;font color='#777777'&gt;· S2 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;3&lt;/b&gt; ● Python / FastAPI — ИИ-сервисы &lt;font color='#777777'&gt;· S3&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;4&lt;/b&gt; ▲ TypeScript / SPA — портал самообслуживания &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;5&lt;/b&gt; ▲ dbt — модели данных как код &lt;font color='#777777'&gt;· S1 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;6&lt;/b&gt; ▲ Avro / Protobuf — схемы контрактов &lt;font color='#777777'&gt;· S4 S5&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#1F77B4'&gt;Trial&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;7&lt;/b&gt; ▲ Cube — семантический слой &lt;font color='#777777'&gt;· S1 S5&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#B38F00'&gt;Assess&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;8&lt;/b&gt; ▲ Kotlin — новые доменные сервисы на JVM &lt;font color='#777777'&gt;· S2 S4&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#7F7F7F'&gt;Hold&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;9&lt;/b&gt; ● PowerBuilder — клиент операторов &lt;font color='#777777'&gt;· S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;10&lt;/b&gt; ● Apache Camel — только адаптер легаси &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;11&lt;/b&gt; ● T-SQL: бизнес-логика в хранимых процедурах DWH &lt;font color='#777777'&gt;· S2 S3&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=9;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="1010" y="120" width="360" height="440" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-81" value="&lt;font style='font-size:12px'&gt;&lt;b&gt;Платформы и инфраструктура&lt;/b&gt;&lt;/font&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#2E8B57'&gt;Adopt&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;12&lt;/b&gt; ▲ Yandex Cloud managed-сервисы, 3 зоны доступности &lt;font color='#777777'&gt;· S6 S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;13&lt;/b&gt; ▲ Managed Kubernetes — среды доменов &lt;font color='#777777'&gt;· S2 S3 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;14&lt;/b&gt; ▲ Managed Kafka + Schema Registry &lt;font color='#777777'&gt;· S1 S4 S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;15&lt;/b&gt; ▲ API Gateway (Yandex API Gateway / Kong) &lt;font color='#777777'&gt;· S2 S3 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;16&lt;/b&gt; ▲ Terraform — IaC-шаблон домена &lt;font color='#777777'&gt;· S4 S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;17&lt;/b&gt; ▲ Keycloak + Yandex Cloud IAM — SSO, MFA &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;18&lt;/b&gt; ▲ Yandex KMS + Vault — ключи по доменам &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;19&lt;/b&gt; ▲ GitLab CI + Privacy Gate &lt;font color='#777777'&gt;· S5 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;20&lt;/b&gt; ▲ Yandex Monitoring + VictoriaMetrics &lt;font color='#777777'&gt;· S6 S1&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#1F77B4'&gt;Trial&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;21&lt;/b&gt; ▲ OPA — ABAC / RLS &lt;font color='#777777'&gt;· S5 S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;22&lt;/b&gt; ▲ OpenSearch — аудит и SIEM &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;23&lt;/b&gt; ▲ Yandex Backup + кросс-региональный DR &lt;font color='#777777'&gt;· S6&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#B38F00'&gt;Assess&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;24&lt;/b&gt; ▲ Service mesh (Istio) — mTLS внутри домена &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;25&lt;/b&gt; ▲ Yandex IoT Core — телеметрия оборудования &lt;font color='#777777'&gt;· S4&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#7F7F7F'&gt;Hold&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;26&lt;/b&gt; ● On-prem SQL Server 2008 (DWH) → in-place 2019, заморозка &lt;font color='#777777'&gt;· S5 S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;27&lt;/b&gt; ● On-prem площадка без DR &lt;font color='#777777'&gt;· S6&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=9;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="1390" y="120" width="360" height="440" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-82" value="&lt;font style='font-size:12px'&gt;&lt;b&gt;Методологии и практики&lt;/b&gt;&lt;/font&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#2E8B57'&gt;Adopt&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;44&lt;/b&gt; ▲ DDD: домены и ограниченные контексты &lt;font color='#777777'&gt;· S2 S3 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;45&lt;/b&gt; ▲ Data Mesh: доменные data products &lt;font color='#777777'&gt;· S1 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;46&lt;/b&gt; ▲ Data contracts: схема + теги + SLA &lt;font color='#777777'&gt;· S4 S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;47&lt;/b&gt; ▲ Privacy by Design, тегирование данных &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;48&lt;/b&gt; ▲ ABAC и RLS по домену и уровню доступа &lt;font color='#777777'&gt;· S5 S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;49&lt;/b&gt; ▲ Strangler fig — вынос логики из DWH &lt;font color='#777777'&gt;· S2 S3&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;50&lt;/b&gt; ▲ Anti-corruption layer перед легаси &lt;font color='#777777'&gt;· S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;51&lt;/b&gt; ▲ IaC и GitOps &lt;font color='#777777'&gt;· S4 S6&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#1F77B4'&gt;Trial&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;52&lt;/b&gt; ▲ SLO для data products и отчётов (SRE) &lt;font color='#777777'&gt;· S6 S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;53&lt;/b&gt; ▲ MLOps: реестр, валидация, мониторинг дрейфа &lt;font color='#777777'&gt;· S3&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;54&lt;/b&gt; ▲ DataOps: тесты dbt, Privacy Gate в CI &lt;font color='#777777'&gt;· S1 S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;55&lt;/b&gt; ▲ FinOps — контроль облачных затрат &lt;font color='#777777'&gt;· S6&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#B38F00'&gt;Assess&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;56&lt;/b&gt; ▲ Federated computational governance (совет доменов) &lt;font color='#777777'&gt;· S4&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#7F7F7F'&gt;Hold&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;57&lt;/b&gt; ● Точечные интеграции через ESB &lt;font color='#777777'&gt;· S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;58&lt;/b&gt; ● Логика расчётов в BI-отчётах &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;59&lt;/b&gt; ● Отчёты «под заказ» через команду DWH &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=9;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="1010" y="620" width="360" height="440" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-83" value="&lt;font style='font-size:12px'&gt;&lt;b&gt;Данные и аналитика&lt;/b&gt;&lt;/font&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#2E8B57'&gt;Adopt&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;28&lt;/b&gt; ▲ Object Storage + Apache Iceberg — lakehouse &lt;font color='#777777'&gt;· S1 S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;29&lt;/b&gt; ▲ Managed ClickHouse — витрины &lt;font color='#777777'&gt;· S1 S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;30&lt;/b&gt; ▲ Spark на Data Proc — трансформации &lt;font color='#777777'&gt;· S1 S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;31&lt;/b&gt; ▲ Managed Airflow — оркестрация &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;32&lt;/b&gt; ▲ Data Transfer / Debezium — CDC без медтаблиц &lt;font color='#777777'&gt;· S1 S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;33&lt;/b&gt; ▲ OpenMetadata — каталог, контракты, lineage &lt;font color='#777777'&gt;· S1 S4 S5&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;34&lt;/b&gt; ▲ Yandex DataLens — BI и конструктор отчётов &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;35&lt;/b&gt; ▲ DataSphere + MLflow — ML-платформа &lt;font color='#777777'&gt;· S3&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#1F77B4'&gt;Trial&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;36&lt;/b&gt; ▲ Trino — федеративные запросы, песочницы &lt;font color='#777777'&gt;· S1 S2 S3 S4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;37&lt;/b&gt; ▲ Soda / Great Expectations — качество данных &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#B38F00'&gt;Assess&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;38&lt;/b&gt; ▲ Feast — feature store &lt;font color='#777777'&gt;· S3&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;39&lt;/b&gt; ▲ Managed Greenplum — MPP для сложных соединений &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;40&lt;/b&gt; ▲ Apache Flink — потоковая аналитика &lt;font color='#777777'&gt;· S1 S6&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;41&lt;/b&gt; ▲ Apache Superset — резервный BI &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div style='margin-top:4px'&gt;&lt;b&gt;&lt;font color='#7F7F7F'&gt;Hold&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;42&lt;/b&gt; ● Power BI с кастомизациями — поэтапный вывод &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;43&lt;/b&gt; ● ETL-трансформации внутри DWH &lt;font color='#777777'&gt;· S1&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=9;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="1390" y="620" width="360" height="440" as="geometry"/>
+    </mxCell>
+    <mxCell id="radar-84" value="&lt;b&gt;Легенда.&lt;/b&gt; ● — уже в ландшафте, ▲ — предлагается; цвет — кольцо. Технологии в Hold сохраняются только на переходный период и имеют план вывода (см. реестр)." style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="20" y="1085" width="900" height="40" as="geometry"/>
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>
