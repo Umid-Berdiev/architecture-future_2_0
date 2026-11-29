@@ -1,0 +1,1286 @@
+$ docker compose up -d   # LocalStack 4.6 community: ec2, s3, iam, sts → http://localhost:4566
+
+$ terraform init
+Terraform has been successfully initialized!
+
+$ terraform validate
+Success! The configuration is valid.
+
+
+$ terraform plan -out=lab.tfplan
+data.aws_ami.os: Reading...
+data.aws_ami.os: Read complete after 0s [id=ami-03cf127a]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # aws_ebs_volume.data will be created
+  + resource "aws_ebs_volume" "data" {
+      + arn               = (known after apply)
+      + availability_zone = "eu-central-1a"
+      + create_time       = (known after apply)
+      + encrypted         = (known after apply)
+      + final_snapshot    = false
+      + id                = (known after apply)
+      + iops              = (known after apply)
+      + kms_key_id        = (known after apply)
+      + region            = "eu-central-1"
+      + size              = 50
+      + snapshot_id       = (known after apply)
+      + tags              = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-data-volume"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "data"
+        }
+      + tags_all          = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-data-volume"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "data"
+        }
+      + throughput        = (known after apply)
+      + type              = "gp3"
+    }
+
+  # aws_eip.nat will be created
+  + resource "aws_eip" "nat" {
+      + allocation_id        = (known after apply)
+      + arn                  = (known after apply)
+      + association_id       = (known after apply)
+      + carrier_ip           = (known after apply)
+      + customer_owned_ip    = (known after apply)
+      + domain               = "vpc"
+      + id                   = (known after apply)
+      + instance             = (known after apply)
+      + ipam_pool_id         = (known after apply)
+      + network_border_group = (known after apply)
+      + network_interface    = (known after apply)
+      + private_dns          = (known after apply)
+      + private_ip           = (known after apply)
+      + ptr_record           = (known after apply)
+      + public_dns           = (known after apply)
+      + public_ip            = (known after apply)
+      + public_ipv4_pool     = (known after apply)
+      + region               = "eu-central-1"
+      + tags                 = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-nat-eip"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-nat-eip"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+    }
+
+  # aws_iam_instance_profile.vm will be created
+  + resource "aws_iam_instance_profile" "vm" {
+      + arn         = (known after apply)
+      + create_date = (known after apply)
+      + id          = (known after apply)
+      + name        = "future20-fintech-dev-profile-vm"
+      + name_prefix = (known after apply)
+      + path        = "/"
+      + role        = "future20-fintech-dev-role-vm"
+      + tags_all    = (known after apply)
+      + unique_id   = (known after apply)
+    }
+
+  # aws_iam_role.vm will be created
+  + resource "aws_iam_role" "vm" {
+      + arn                   = (known after apply)
+      + assume_role_policy    = jsonencode(
+            {
+              + Statement = [
+                  + {
+                      + Action    = "sts:AssumeRole"
+                      + Effect    = "Allow"
+                      + Principal = {
+                          + Service = "ec2.amazonaws.com"
+                        }
+                    },
+                ]
+              + Version   = "2012-10-17"
+            }
+        )
+      + create_date           = (known after apply)
+      + force_detach_policies = false
+      + id                    = (known after apply)
+      + managed_policy_arns   = (known after apply)
+      + max_session_duration  = 3600
+      + name                  = "future20-fintech-dev-role-vm"
+      + name_prefix           = (known after apply)
+      + path                  = "/"
+      + tags                  = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all              = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + unique_id             = (known after apply)
+
+      + inline_policy (known after apply)
+    }
+
+  # aws_iam_role_policy.vm_bucket will be created
+  + resource "aws_iam_role_policy" "vm_bucket" {
+      + id          = (known after apply)
+      + name        = "future20-fintech-dev-policy-lakehouse-raw"
+      + name_prefix = (known after apply)
+      + policy      = (known after apply)
+      + role        = (known after apply)
+    }
+
+  # aws_instance.app[0] will be created
+  + resource "aws_instance" "app" {
+      + ami                                  = "ami-03cf127a"
+      + arn                                  = (known after apply)
+      + associate_public_ip_address          = false
+      + availability_zone                    = (known after apply)
+      + disable_api_stop                     = (known after apply)
+      + disable_api_termination              = (known after apply)
+      + ebs_optimized                        = (known after apply)
+      + enable_primary_ipv6                  = (known after apply)
+      + force_destroy                        = false
+      + get_password_data                    = false
+      + host_id                              = (known after apply)
+      + host_resource_group_arn              = (known after apply)
+      + iam_instance_profile                 = "future20-fintech-dev-profile-vm"
+      + id                                   = (known after apply)
+      + instance_initiated_shutdown_behavior = (known after apply)
+      + instance_lifecycle                   = (known after apply)
+      + instance_state                       = (known after apply)
+      + instance_type                        = "t3.small"
+      + ipv6_address_count                   = (known after apply)
+      + ipv6_addresses                       = (known after apply)
+      + key_name                             = "future20-fintech-dev-admin"
+      + monitoring                           = (known after apply)
+      + outpost_arn                          = (known after apply)
+      + password_data                        = (known after apply)
+      + placement_group                      = (known after apply)
+      + placement_group_id                   = (known after apply)
+      + placement_partition_number           = (known after apply)
+      + primary_network_interface_id         = (known after apply)
+      + private_dns                          = (known after apply)
+      + private_ip                           = (known after apply)
+      + public_dns                           = (known after apply)
+      + public_ip                            = (known after apply)
+      + region                               = "eu-central-1"
+      + secondary_private_ips                = (known after apply)
+      + security_groups                      = (known after apply)
+      + source_dest_check                    = true
+      + spot_instance_request_id             = (known after apply)
+      + subnet_id                            = (known after apply)
+      + tags                                 = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-app-1"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "app"
+        }
+      + tags_all                             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-app-1"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "app"
+        }
+      + tenancy                              = (known after apply)
+      + user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT
+      + user_data_base64                     = (known after apply)
+      + user_data_replace_on_change          = false
+      + vpc_security_group_ids               = (known after apply)
+
+      + capacity_reservation_specification (known after apply)
+
+      + cpu_options (known after apply)
+
+      + ebs_block_device (known after apply)
+
+      + enclave_options (known after apply)
+
+      + ephemeral_block_device (known after apply)
+
+      + instance_market_options (known after apply)
+
+      + maintenance_options (known after apply)
+
+      + metadata_options (known after apply)
+
+      + network_interface (known after apply)
+
+      + primary_network_interface (known after apply)
+
+      + private_dns_name_options (known after apply)
+
+      + root_block_device {
+          + delete_on_termination = true
+          + device_name           = (known after apply)
+          + encrypted             = (known after apply)
+          + iops                  = (known after apply)
+          + kms_key_id            = (known after apply)
+          + tags_all              = (known after apply)
+          + throughput            = (known after apply)
+          + volume_id             = (known after apply)
+          + volume_size           = 20
+          + volume_type           = "gp3"
+        }
+
+      + secondary_network_interface (known after apply)
+    }
+
+  # aws_instance.app[1] will be created
+  + resource "aws_instance" "app" {
+      + ami                                  = "ami-03cf127a"
+      + arn                                  = (known after apply)
+      + associate_public_ip_address          = false
+      + availability_zone                    = (known after apply)
+      + disable_api_stop                     = (known after apply)
+      + disable_api_termination              = (known after apply)
+      + ebs_optimized                        = (known after apply)
+      + enable_primary_ipv6                  = (known after apply)
+      + force_destroy                        = false
+      + get_password_data                    = false
+      + host_id                              = (known after apply)
+      + host_resource_group_arn              = (known after apply)
+      + iam_instance_profile                 = "future20-fintech-dev-profile-vm"
+      + id                                   = (known after apply)
+      + instance_initiated_shutdown_behavior = (known after apply)
+      + instance_lifecycle                   = (known after apply)
+      + instance_state                       = (known after apply)
+      + instance_type                        = "t3.small"
+      + ipv6_address_count                   = (known after apply)
+      + ipv6_addresses                       = (known after apply)
+      + key_name                             = "future20-fintech-dev-admin"
+      + monitoring                           = (known after apply)
+      + outpost_arn                          = (known after apply)
+      + password_data                        = (known after apply)
+      + placement_group                      = (known after apply)
+      + placement_group_id                   = (known after apply)
+      + placement_partition_number           = (known after apply)
+      + primary_network_interface_id         = (known after apply)
+      + private_dns                          = (known after apply)
+      + private_ip                           = (known after apply)
+      + public_dns                           = (known after apply)
+      + public_ip                            = (known after apply)
+      + region                               = "eu-central-1"
+      + secondary_private_ips                = (known after apply)
+      + security_groups                      = (known after apply)
+      + source_dest_check                    = true
+      + spot_instance_request_id             = (known after apply)
+      + subnet_id                            = (known after apply)
+      + tags                                 = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-app-2"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "app"
+        }
+      + tags_all                             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-app-2"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "app"
+        }
+      + tenancy                              = (known after apply)
+      + user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT
+      + user_data_base64                     = (known after apply)
+      + user_data_replace_on_change          = false
+      + vpc_security_group_ids               = (known after apply)
+
+      + capacity_reservation_specification (known after apply)
+
+      + cpu_options (known after apply)
+
+      + ebs_block_device (known after apply)
+
+      + enclave_options (known after apply)
+
+      + ephemeral_block_device (known after apply)
+
+      + instance_market_options (known after apply)
+
+      + maintenance_options (known after apply)
+
+      + metadata_options (known after apply)
+
+      + network_interface (known after apply)
+
+      + primary_network_interface (known after apply)
+
+      + private_dns_name_options (known after apply)
+
+      + root_block_device {
+          + delete_on_termination = true
+          + device_name           = (known after apply)
+          + encrypted             = (known after apply)
+          + iops                  = (known after apply)
+          + kms_key_id            = (known after apply)
+          + tags_all              = (known after apply)
+          + throughput            = (known after apply)
+          + volume_id             = (known after apply)
+          + volume_size           = 20
+          + volume_type           = "gp3"
+        }
+
+      + secondary_network_interface (known after apply)
+    }
+
+  # aws_instance.bastion will be created
+  + resource "aws_instance" "bastion" {
+      + ami                                  = "ami-03cf127a"
+      + arn                                  = (known after apply)
+      + associate_public_ip_address          = true
+      + availability_zone                    = (known after apply)
+      + disable_api_stop                     = (known after apply)
+      + disable_api_termination              = (known after apply)
+      + ebs_optimized                        = (known after apply)
+      + enable_primary_ipv6                  = (known after apply)
+      + force_destroy                        = false
+      + get_password_data                    = false
+      + host_id                              = (known after apply)
+      + host_resource_group_arn              = (known after apply)
+      + iam_instance_profile                 = (known after apply)
+      + id                                   = (known after apply)
+      + instance_initiated_shutdown_behavior = (known after apply)
+      + instance_lifecycle                   = (known after apply)
+      + instance_state                       = (known after apply)
+      + instance_type                        = "t3.micro"
+      + ipv6_address_count                   = (known after apply)
+      + ipv6_addresses                       = (known after apply)
+      + key_name                             = "future20-fintech-dev-admin"
+      + monitoring                           = (known after apply)
+      + outpost_arn                          = (known after apply)
+      + password_data                        = (known after apply)
+      + placement_group                      = (known after apply)
+      + placement_group_id                   = (known after apply)
+      + placement_partition_number           = (known after apply)
+      + primary_network_interface_id         = (known after apply)
+      + private_dns                          = (known after apply)
+      + private_ip                           = (known after apply)
+      + public_dns                           = (known after apply)
+      + public_ip                            = (known after apply)
+      + region                               = "eu-central-1"
+      + secondary_private_ips                = (known after apply)
+      + security_groups                      = (known after apply)
+      + source_dest_check                    = true
+      + spot_instance_request_id             = (known after apply)
+      + subnet_id                            = (known after apply)
+      + tags                                 = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-bastion"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "bastion"
+        }
+      + tags_all                             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-bastion"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "bastion"
+        }
+      + tenancy                              = (known after apply)
+      + user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT
+      + user_data_base64                     = (known after apply)
+      + user_data_replace_on_change          = false
+      + vpc_security_group_ids               = (known after apply)
+
+      + capacity_reservation_specification (known after apply)
+
+      + cpu_options (known after apply)
+
+      + ebs_block_device (known after apply)
+
+      + enclave_options (known after apply)
+
+      + ephemeral_block_device (known after apply)
+
+      + instance_market_options (known after apply)
+
+      + maintenance_options (known after apply)
+
+      + metadata_options (known after apply)
+
+      + network_interface (known after apply)
+
+      + primary_network_interface (known after apply)
+
+      + private_dns_name_options (known after apply)
+
+      + root_block_device {
+          + delete_on_termination = true
+          + device_name           = (known after apply)
+          + encrypted             = (known after apply)
+          + iops                  = (known after apply)
+          + kms_key_id            = (known after apply)
+          + tags_all              = (known after apply)
+          + throughput            = (known after apply)
+          + volume_id             = (known after apply)
+          + volume_size           = 20
+          + volume_type           = "gp3"
+        }
+
+      + secondary_network_interface (known after apply)
+    }
+
+  # aws_instance.data will be created
+  + resource "aws_instance" "data" {
+      + ami                                  = "ami-03cf127a"
+      + arn                                  = (known after apply)
+      + associate_public_ip_address          = false
+      + availability_zone                    = (known after apply)
+      + disable_api_stop                     = (known after apply)
+      + disable_api_termination              = (known after apply)
+      + ebs_optimized                        = (known after apply)
+      + enable_primary_ipv6                  = (known after apply)
+      + force_destroy                        = false
+      + get_password_data                    = false
+      + host_id                              = (known after apply)
+      + host_resource_group_arn              = (known after apply)
+      + iam_instance_profile                 = "future20-fintech-dev-profile-vm"
+      + id                                   = (known after apply)
+      + instance_initiated_shutdown_behavior = (known after apply)
+      + instance_lifecycle                   = (known after apply)
+      + instance_state                       = (known after apply)
+      + instance_type                        = "t3.medium"
+      + ipv6_address_count                   = (known after apply)
+      + ipv6_addresses                       = (known after apply)
+      + key_name                             = "future20-fintech-dev-admin"
+      + monitoring                           = (known after apply)
+      + outpost_arn                          = (known after apply)
+      + password_data                        = (known after apply)
+      + placement_group                      = (known after apply)
+      + placement_group_id                   = (known after apply)
+      + placement_partition_number           = (known after apply)
+      + primary_network_interface_id         = (known after apply)
+      + private_dns                          = (known after apply)
+      + private_ip                           = (known after apply)
+      + public_dns                           = (known after apply)
+      + public_ip                            = (known after apply)
+      + region                               = "eu-central-1"
+      + secondary_private_ips                = (known after apply)
+      + security_groups                      = (known after apply)
+      + source_dest_check                    = true
+      + spot_instance_request_id             = (known after apply)
+      + subnet_id                            = (known after apply)
+      + tags                                 = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-data"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "data"
+        }
+      + tags_all                             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-data"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "data"
+        }
+      + tenancy                              = (known after apply)
+      + user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT
+      + user_data_base64                     = (known after apply)
+      + user_data_replace_on_change          = false
+      + vpc_security_group_ids               = (known after apply)
+
+      + capacity_reservation_specification (known after apply)
+
+      + cpu_options (known after apply)
+
+      + ebs_block_device (known after apply)
+
+      + enclave_options (known after apply)
+
+      + ephemeral_block_device (known after apply)
+
+      + instance_market_options (known after apply)
+
+      + maintenance_options (known after apply)
+
+      + metadata_options (known after apply)
+
+      + network_interface (known after apply)
+
+      + primary_network_interface (known after apply)
+
+      + private_dns_name_options (known after apply)
+
+      + root_block_device {
+          + delete_on_termination = true
+          + device_name           = (known after apply)
+          + encrypted             = (known after apply)
+          + iops                  = (known after apply)
+          + kms_key_id            = (known after apply)
+          + tags_all              = (known after apply)
+          + throughput            = (known after apply)
+          + volume_id             = (known after apply)
+          + volume_size           = 20
+          + volume_type           = "gp3"
+        }
+
+      + secondary_network_interface (known after apply)
+    }
+
+  # aws_internet_gateway.this will be created
+  + resource "aws_internet_gateway" "this" {
+      + arn      = (known after apply)
+      + id       = (known after apply)
+      + owner_id = (known after apply)
+      + region   = "eu-central-1"
+      + tags     = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-igw"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-igw"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id   = (known after apply)
+    }
+
+  # aws_key_pair.admin will be created
+  + resource "aws_key_pair" "admin" {
+      + arn             = (known after apply)
+      + fingerprint     = (known after apply)
+      + id              = (known after apply)
+      + key_name        = "future20-fintech-dev-admin"
+      + key_name_prefix = (known after apply)
+      + key_pair_id     = (known after apply)
+      + key_type        = (known after apply)
+      + public_key      = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab"
+      + region          = "eu-central-1"
+      + tags            = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all        = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+    }
+
+  # aws_nat_gateway.this will be created
+  + resource "aws_nat_gateway" "this" {
+      + allocation_id                      = (known after apply)
+      + association_id                     = (known after apply)
+      + auto_provision_zones               = (known after apply)
+      + auto_scaling_ips                   = (known after apply)
+      + availability_mode                  = (known after apply)
+      + connectivity_type                  = "public"
+      + id                                 = (known after apply)
+      + network_interface_id               = (known after apply)
+      + private_ip                         = (known after apply)
+      + public_ip                          = (known after apply)
+      + region                             = "eu-central-1"
+      + regional_nat_gateway_address       = (known after apply)
+      + regional_nat_gateway_auto_mode     = (known after apply)
+      + route_table_id                     = (known after apply)
+      + secondary_allocation_ids           = (known after apply)
+      + secondary_private_ip_address_count = (known after apply)
+      + secondary_private_ip_addresses     = (known after apply)
+      + subnet_id                          = (known after apply)
+      + tags                               = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-nat"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all                           = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-nat"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id                             = (known after apply)
+    }
+
+  # aws_route_table.private will be created
+  + resource "aws_route_table" "private" {
+      + arn              = (known after apply)
+      + id               = (known after apply)
+      + owner_id         = (known after apply)
+      + propagating_vgws = (known after apply)
+      + region           = "eu-central-1"
+      + route            = [
+          + {
+              + cidr_block                 = "0.0.0.0/0"
+              + nat_gateway_id             = (known after apply)
+                # (12 unchanged attributes hidden)
+            },
+        ]
+      + tags             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-rt-private"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all         = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-rt-private"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id           = (known after apply)
+    }
+
+  # aws_route_table.public will be created
+  + resource "aws_route_table" "public" {
+      + arn              = (known after apply)
+      + id               = (known after apply)
+      + owner_id         = (known after apply)
+      + propagating_vgws = (known after apply)
+      + region           = "eu-central-1"
+      + route            = [
+          + {
+              + cidr_block                 = "0.0.0.0/0"
+              + gateway_id                 = (known after apply)
+                # (12 unchanged attributes hidden)
+            },
+        ]
+      + tags             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-rt-public"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all         = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-rt-public"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id           = (known after apply)
+    }
+
+  # aws_route_table_association.private["eu-central-1a"] will be created
+  + resource "aws_route_table_association" "private" {
+      + id             = (known after apply)
+      + region         = "eu-central-1"
+      + route_table_id = (known after apply)
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.private["eu-central-1b"] will be created
+  + resource "aws_route_table_association" "private" {
+      + id             = (known after apply)
+      + region         = "eu-central-1"
+      + route_table_id = (known after apply)
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.public will be created
+  + resource "aws_route_table_association" "public" {
+      + id             = (known after apply)
+      + region         = "eu-central-1"
+      + route_table_id = (known after apply)
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_s3_bucket.raw will be created
+  + resource "aws_s3_bucket" "raw" {
+      + acceleration_status         = (known after apply)
+      + acl                         = (known after apply)
+      + arn                         = (known after apply)
+      + bucket                      = (known after apply)
+      + bucket_domain_name          = (known after apply)
+      + bucket_namespace            = (known after apply)
+      + bucket_prefix               = (known after apply)
+      + bucket_region               = (known after apply)
+      + bucket_regional_domain_name = (known after apply)
+      + force_destroy               = true
+      + hosted_zone_id              = (known after apply)
+      + id                          = (known after apply)
+      + object_lock_enabled         = (known after apply)
+      + policy                      = (known after apply)
+      + region                      = "eu-central-1"
+      + request_payer               = (known after apply)
+      + tags                        = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-lakehouse-raw"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all                    = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-lakehouse-raw"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + website_domain              = (known after apply)
+      + website_endpoint            = (known after apply)
+
+      + cors_rule (known after apply)
+
+      + grant (known after apply)
+
+      + lifecycle_rule (known after apply)
+
+      + logging (known after apply)
+
+      + object_lock_configuration (known after apply)
+
+      + replication_configuration (known after apply)
+
+      + server_side_encryption_configuration (known after apply)
+
+      + versioning (known after apply)
+
+      + website (known after apply)
+    }
+
+  # aws_s3_bucket_public_access_block.raw will be created
+  + resource "aws_s3_bucket_public_access_block" "raw" {
+      + block_public_acls       = true
+      + block_public_policy     = true
+      + bucket                  = (known after apply)
+      + id                      = (known after apply)
+      + ignore_public_acls      = true
+      + region                  = "eu-central-1"
+      + restrict_public_buckets = true
+    }
+
+  # aws_s3_bucket_versioning.raw will be created
+  + resource "aws_s3_bucket_versioning" "raw" {
+      + bucket = (known after apply)
+      + id     = (known after apply)
+      + region = "eu-central-1"
+
+      + versioning_configuration {
+          + mfa_delete = (known after apply)
+          + status     = "Suspended"
+        }
+    }
+
+  # aws_security_group.app will be created
+  + resource "aws_security_group" "app" {
+      + arn                    = (known after apply)
+      + description            = "Application tier: SSH from bastion, app port from inside the VPC"
+      + egress                 = [
+          + {
+              + cidr_blocks      = [
+                  + "0.0.0.0/0",
+                ]
+              + description      = "Any egress (through NAT)"
+              + from_port        = 0
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "-1"
+              + security_groups  = []
+              + self             = false
+              + to_port          = 0
+            },
+        ]
+      + id                     = (known after apply)
+      + ingress                = [
+          + {
+              + cidr_blocks      = [
+                  + "10.10.0.0/16",
+                ]
+              + description      = "Application port from the domain network"
+              + from_port        = 8080
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "tcp"
+              + security_groups  = []
+              + self             = false
+              + to_port          = 8080
+            },
+          + {
+              + cidr_blocks      = []
+              + description      = "SSH from bastion"
+              + from_port        = 22
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "tcp"
+              + security_groups  = (known after apply)
+              + self             = false
+              + to_port          = 22
+            },
+          + {
+              + cidr_blocks      = []
+              + description      = "Traffic between app nodes"
+              + from_port        = 0
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "-1"
+              + security_groups  = []
+              + self             = true
+              + to_port          = 0
+            },
+        ]
+      + name                   = "future20-fintech-dev-sg-app"
+      + name_prefix            = (known after apply)
+      + owner_id               = (known after apply)
+      + region                 = "eu-central-1"
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-sg-app"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all               = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-sg-app"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id                 = (known after apply)
+    }
+
+  # aws_security_group.bastion will be created
+  + resource "aws_security_group" "bastion" {
+      + arn                    = (known after apply)
+      + description            = "SSH from administrators, unrestricted egress"
+      + egress                 = [
+          + {
+              + cidr_blocks      = [
+                  + "0.0.0.0/0",
+                ]
+              + description      = "Any egress"
+              + from_port        = 0
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "-1"
+              + security_groups  = []
+              + self             = false
+              + to_port          = 0
+            },
+        ]
+      + id                     = (known after apply)
+      + ingress                = [
+          + {
+              + cidr_blocks      = [
+                  + "0.0.0.0/0",
+                ]
+              + description      = "SSH from admin networks"
+              + from_port        = 22
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "tcp"
+              + security_groups  = []
+              + self             = false
+              + to_port          = 22
+            },
+        ]
+      + name                   = "future20-fintech-dev-sg-bastion"
+      + name_prefix            = (known after apply)
+      + owner_id               = (known after apply)
+      + region                 = "eu-central-1"
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-sg-bastion"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all               = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-sg-bastion"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id                 = (known after apply)
+    }
+
+  # aws_security_group.data will be created
+  + resource "aws_security_group" "data" {
+      + arn                    = (known after apply)
+      + description            = "Data tier: SSH from bastion, data ports from the app tier only"
+      + egress                 = [
+          + {
+              + cidr_blocks      = [
+                  + "0.0.0.0/0",
+                ]
+              + description      = "Any egress (through NAT)"
+              + from_port        = 0
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "-1"
+              + security_groups  = []
+              + self             = false
+              + to_port          = 0
+            },
+        ]
+      + id                     = (known after apply)
+      + ingress                = [
+          + {
+              + cidr_blocks      = []
+              + description      = "Data port 8123 from the app tier"
+              + from_port        = 8123
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "tcp"
+              + security_groups  = (known after apply)
+              + self             = false
+              + to_port          = 8123
+            },
+          + {
+              + cidr_blocks      = []
+              + description      = "Data port 9000 from the app tier"
+              + from_port        = 9000
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "tcp"
+              + security_groups  = (known after apply)
+              + self             = false
+              + to_port          = 9000
+            },
+          + {
+              + cidr_blocks      = []
+              + description      = "SSH from bastion"
+              + from_port        = 22
+              + ipv6_cidr_blocks = []
+              + prefix_list_ids  = []
+              + protocol         = "tcp"
+              + security_groups  = (known after apply)
+              + self             = false
+              + to_port          = 22
+            },
+        ]
+      + name                   = "future20-fintech-dev-sg-data"
+      + name_prefix            = (known after apply)
+      + owner_id               = (known after apply)
+      + region                 = "eu-central-1"
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-sg-data"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all               = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-sg-data"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + vpc_id                 = (known after apply)
+    }
+
+  # aws_subnet.private["eu-central-1a"] will be created
+  + resource "aws_subnet" "private" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-central-1a"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.10.1.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block                                = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + network_firewall_connectivity_type             = (known after apply)
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + region                                         = "eu-central-1"
+      + tags                                           = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-subnet-eu-central-1a"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "private"
+        }
+      + tags_all                                       = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-subnet-eu-central-1a"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "private"
+        }
+      + vpc_id                                         = (known after apply)
+    }
+
+  # aws_subnet.private["eu-central-1b"] will be created
+  + resource "aws_subnet" "private" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-central-1b"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.10.2.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block                                = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + network_firewall_connectivity_type             = (known after apply)
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + region                                         = "eu-central-1"
+      + tags                                           = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-subnet-eu-central-1b"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "private"
+        }
+      + tags_all                                       = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-subnet-eu-central-1b"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "private"
+        }
+      + vpc_id                                         = (known after apply)
+    }
+
+  # aws_subnet.public will be created
+  + resource "aws_subnet" "public" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-central-1a"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.10.0.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block                                = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = true
+      + network_firewall_connectivity_type             = (known after apply)
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + region                                         = "eu-central-1"
+      + tags                                           = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-subnet-public"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "public"
+        }
+      + tags_all                                       = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-subnet-public"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+          + "Tier"        = "public"
+        }
+      + vpc_id                                         = (known after apply)
+    }
+
+  # aws_volume_attachment.data will be created
+  + resource "aws_volume_attachment" "data" {
+      + device_name = "/dev/sdf"
+      + id          = (known after apply)
+      + instance_id = (known after apply)
+      + region      = "eu-central-1"
+      + volume_id   = (known after apply)
+    }
+
+  # aws_vpc.this will be created
+  + resource "aws_vpc" "this" {
+      + arn                                  = (known after apply)
+      + cidr_block                           = "10.10.0.0/16"
+      + default_network_acl_id               = (known after apply)
+      + default_route_table_id               = (known after apply)
+      + default_security_group_id            = (known after apply)
+      + dhcp_options_id                      = (known after apply)
+      + enable_dns_hostnames                 = true
+      + enable_dns_support                   = true
+      + enable_network_address_usage_metrics = (known after apply)
+      + id                                   = (known after apply)
+      + instance_tenancy                     = "default"
+      + ipv6_association_id                  = (known after apply)
+      + ipv6_cidr_block                      = (known after apply)
+      + ipv6_cidr_block_network_border_group = (known after apply)
+      + main_route_table_id                  = (known after apply)
+      + network_firewall_association         = (known after apply)
+      + owner_id                             = (known after apply)
+      + region                               = "eu-central-1"
+      + tags                                 = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-vpc"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+      + tags_all                             = {
+          + "CostCenter"  = "fintech-domain"
+          + "Environment" = "dev"
+          + "ManagedBy"   = "terraform"
+          + "Name"        = "future20-fintech-dev-vpc"
+          + "Owner"       = "platform-team"
+          + "Project"     = "future20-fintech"
+        }
+    }
+
+  # random_id.bucket will be created
+  + resource "random_id" "bucket" {
+      + b64_std     = (known after apply)
+      + b64_url     = (known after apply)
+      + byte_length = 3
+      + dec         = (known after apply)
+      + hex         = (known after apply)
+      + id          = (known after apply)
+    }
+
+Plan: 29 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + app_private_ips    = [
+      + (known after apply),
+      + (known after apply),
+    ]
+  + bastion_public_ip  = (known after apply)
+  + data_private_ip    = (known after apply)
+  + data_volume_id     = (known after apply)
+  + instance_profile   = "future20-fintech-dev-profile-vm"
+  + lakehouse_bucket   = (known after apply)
+  + nat_gateway_id     = (known after apply)
+  + nat_public_ip      = (known after apply)
+  + private_subnet_ids = {
+      + eu-central-1a = (known after apply)
+      + eu-central-1b = (known after apply)
+    }
+  + public_subnet_id   = (known after apply)
+  + ssh_via_bastion    = (known after apply)
+  + vpc_id             = (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
+
+Saved the plan to: lab.tfplan
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "lab.tfplan"

@@ -1,0 +1,9 @@
+# Terraform working files and state (state may contain IPs and IDs; keep it out of the public repo)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+# local overrides with account identifiers
+*.auto.tfvars
+override.tf

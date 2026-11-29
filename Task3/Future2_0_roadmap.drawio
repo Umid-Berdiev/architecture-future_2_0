@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device" pages="1">
+ <diagram name="roadmap" id="roadmap">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+   <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="roadmap-89" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-87" target="roadmap-88">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-87" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1510" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-88" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1510" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-86" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-84" target="roadmap-85">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-84" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1400" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-85" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1400" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-83" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-81" target="roadmap-82">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-81" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1290" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-82" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1290" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-80" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-78" target="roadmap-79">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-78" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1180" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-79" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1180" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-77" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-75" target="roadmap-76">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-75" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1070" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-76" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1070" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-74" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-72" target="roadmap-73">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-72" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="960" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-73" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="960" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-71" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-69" target="roadmap-70">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-69" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="850" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-70" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="850" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-68" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-66" target="roadmap-67">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-66" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="740" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-67" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="740" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-65" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-63" target="roadmap-64">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-63" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="630" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-64" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="630" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-62" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-60" target="roadmap-61">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-60" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="520" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-61" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="520" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-59" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;strokeWidth=1;" edge="1" parent="1" source="roadmap-57" target="roadmap-58">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-57" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="410" y="130" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-58" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="410" y="766" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-1" value="&lt;b&gt;Роадмап изменений технологического ландшафта «Будущего 2.0» — 12 месяцев&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=16;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="20" y="10" width="1700" height="30" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-2" value="&lt;i&gt;Полосы — этапы (детали, результаты, команды и ресурсы — в 02-roadmap.md); цвет — бизнес-цель, которой служит этап; красные линии — контрольные точки.&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="20" y="40" width="1700" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-3" value="Квартал 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#CCCCCC;align=center;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="300" y="80" width="330" height="22" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-4" value="Квартал 2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#CCCCCC;align=center;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="630" y="80" width="330" height="22" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-5" value="Квартал 3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#CCCCCC;align=center;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="960" y="80" width="330" height="22" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-6" value="Квартал 4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#CCCCCC;align=center;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="1290" y="80" width="330" height="22" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-7" value="мес. 1" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="300" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-8" value="мес. 2" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="410" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-9" value="мес. 3" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="520" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-10" value="мес. 4" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="630" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-11" value="мес. 5" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="740" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-12" value="мес. 6" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="850" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-13" value="мес. 7" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="960" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-14" value="мес. 8" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1070" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-15" value="мес. 9" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1180" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-16" value="мес. 10" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1290" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-17" value="мес. 11" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1400" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-18" value="мес. 12" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#555555;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1510" y="104" width="110" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-19" value="Архитектура и управление данными — офис CDO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=middle;spacing=8;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="20" y="130" width="280" height="84" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-20" value="" style="rounded=0;fillColor=none;strokeColor=#CCCCCC;" vertex="1" parent="1">
+     <mxGeometry x="300" y="130" width="1320" height="84" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-21" value="&lt;b&gt;A1&lt;/b&gt; Целевая архитектура, границы доменов, план проектов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="303" y="138" width="324" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-22" value="&lt;b&gt;A2&lt;/b&gt; Каталог, контракты, теги, владельцы data products" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="413" y="172" width="544" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-23" value="&lt;b&gt;A3&lt;/b&gt; Operating model: совет доменов, SLA data products" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="853" y="138" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-24" value="&lt;b&gt;A4&lt;/b&gt; Расширение каталога и контрактов на партнёров" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1183" y="172" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-25" value="Платформа данных и портал" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=middle;spacing=8;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="20" y="220" width="280" height="118" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-26" value="" style="rounded=0;fillColor=none;strokeColor=#CCCCCC;" vertex="1" parent="1">
+     <mxGeometry x="300" y="220" width="1320" height="118" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-27" value="&lt;b&gt;B1&lt;/b&gt; Фундамент: lakehouse, Kafka, Airflow, dbt" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="413" y="228" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-28" value="&lt;b&gt;B2&lt;/b&gt; Первые data products и витрины: головной офис, операции клиник" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="523" y="262" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-29" value="&lt;b&gt;B3&lt;/b&gt; Портал MVP: DataLens, семантический слой, RLS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="633" y="296" width="324" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-30" value="&lt;b&gt;B4&lt;/b&gt; Перенос отчётов Power BI в семантический слой" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="853" y="228" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-31" value="&lt;b&gt;B5&lt;/b&gt; Песочницы доменов, Data API, подписки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="963" y="262" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-32" value="&lt;b&gt;B6&lt;/b&gt; Все домены в витрине; SLO отчётов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1183" y="296" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-33" value="Домены: финтех, ИИ, головной офис, партнёры" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=middle;spacing=8;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="20" y="344" width="280" height="118" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-34" value="" style="rounded=0;fillColor=none;strokeColor=#CCCCCC;" vertex="1" parent="1">
+     <mxGeometry x="300" y="344" width="1320" height="118" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-35" value="&lt;b&gt;C1&lt;/b&gt; Вынос финтех-логики из DWH; контракт «Счёт v2»; API Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="523" y="352" width="654" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-36" value="&lt;b&gt;C2&lt;/b&gt; Контур ИИ: ML-платформа, медхранилище, контракт «Диагностика v1»" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="633" y="386" width="654" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-37" value="&lt;b&gt;C3&lt;/b&gt; Корпоративные сервисы головного офиса вне DWH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="743" y="420" width="654" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-38" value="&lt;b&gt;C4&lt;/b&gt; Шаблон домена; пилот партнёра (фарма)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1183" y="352" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-39" value="Безопасность и регуляторика" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=middle;spacing=8;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="20" y="468" width="280" height="84" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-40" value="" style="rounded=0;fillColor=none;strokeColor=#CCCCCC;" vertex="1" parent="1">
+     <mxGeometry x="300" y="468" width="1320" height="84" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-41" value="&lt;b&gt;D1&lt;/b&gt; Требования к облаку: ПДн, ГОСТ 57580, лицензии; модель угроз" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="303" y="476" width="324" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-42" value="&lt;b&gt;D2&lt;/b&gt; IAM/SSO, ABAC (OPA), KMS, Privacy Gate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="413" y="510" width="544" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-43" value="&lt;b&gt;D3&lt;/b&gt; Аудит и SIEM, DLP, мониторинг доступа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="743" y="476" width="544" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-44" value="&lt;b&gt;D4&lt;/b&gt; Аудит соответствия и подготовка к проверкам" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1293" y="476" width="324" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-45" value="Облако и инфраструктура" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=middle;spacing=8;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="20" y="558" width="280" height="118" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-46" value="" style="rounded=0;fillColor=none;strokeColor=#CCCCCC;" vertex="1" parent="1">
+     <mxGeometry x="300" y="558" width="1320" height="118" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-47" value="&lt;b&gt;E1&lt;/b&gt; Landing zone Yandex Cloud: IaC, сети, среды доменов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D79B00;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="303" y="566" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-48" value="&lt;b&gt;E2&lt;/b&gt; Миграция платформы данных и контуров финтеха / ИИ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D79B00;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="633" y="600" width="654" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-49" value="&lt;b&gt;E3&lt;/b&gt; DR: 3 зоны, резервный регион, тесты восстановления" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D79B00;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="963" y="566" width="544" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-50" value="&lt;b&gt;E4&lt;/b&gt; FinOps и автомасштабирование" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D79B00;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1183" y="634" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-51" value="Легаси: медсистема клиник" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=middle;spacing=8;fontSize=11;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="20" y="682" width="280" height="84" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-52" value="" style="rounded=0;fillColor=none;strokeColor=#CCCCCC;" vertex="1" parent="1">
+     <mxGeometry x="300" y="682" width="1320" height="84" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-53" value="&lt;b&gt;F1&lt;/b&gt; Заморозка DWH: запрет новых трансформаций, инвентаризация логики" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F77B4;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="303" y="690" width="324" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-54" value="&lt;b&gt;F2&lt;/b&gt; In-place SQL Server 2019; Camel как адаптер; CDC без медтаблиц" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E8B57;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="523" y="724" width="544" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-55" value="&lt;b&gt;F3&lt;/b&gt; Вывод Power BI; остановка старых ETL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7B5EA7;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1073" y="690" width="434" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-56" value="&lt;b&gt;F4&lt;/b&gt; Поддержка PowerBuilder подрядчиком; план замены медсистемы" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D79B00;strokeColor=none;fontColor=#FFFFFF;fontSize=9;align=left;spacingLeft=6;arcSize=20;" vertex="1" parent="1">
+     <mxGeometry x="1293" y="724" width="324" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-90" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="630" y="74" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-91" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="630" y="782" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-92" value="" style="endArrow=none;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;dashPattern=6 3;" edge="1" parent="1" source="roadmap-90" target="roadmap-91">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-93" value="&lt;b&gt;M1 · Промежуточное состояние&lt;/b&gt;&lt;br&gt;архитектура согласована, домены определены, проекты витрины запланированы" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=9;align=left;spacing=4;verticalAlign=top;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="330" y="786" width="296" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-94" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="960" y="74" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-95" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="960" y="782" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-96" value="" style="endArrow=none;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;dashPattern=6 3;" edge="1" parent="1" source="roadmap-94" target="roadmap-95">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-97" value="&lt;b&gt;M2 · Портал MVP&lt;/b&gt;&lt;br&gt;первые витрины: финансы группы и операции клиник; доступ по уровню" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=9;align=left;spacing=4;verticalAlign=top;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="660" y="856" width="296" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-98" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1290" y="74" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-99" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1290" y="782" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-100" value="" style="endArrow=none;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;dashPattern=6 3;" edge="1" parent="1" source="roadmap-98" target="roadmap-99">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-101" value="&lt;b&gt;M3 · Домены независимы&lt;/b&gt;&lt;br&gt;финтех и ИИ вне DWH; контракты, Kafka; DataLens вместо Power BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=9;align=left;spacing=4;verticalAlign=top;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="990" y="786" width="296" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-102" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1620" y="74" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-103" value="" style="shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1620" y="782" width="1" height="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-104" value="" style="endArrow=none;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;dashPattern=6 3;" edge="1" parent="1" source="roadmap-102" target="roadmap-103">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-105" value="&lt;b&gt;M4 · Финальное состояние&lt;/b&gt;&lt;br&gt;портал самообслуживания для всех доменов; облако с DR; легаси только в клиниках" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=9;align=left;spacing=4;verticalAlign=top;fontColor=#333333;" vertex="1" parent="1">
+     <mxGeometry x="1320" y="856" width="296" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-106" value="&lt;b&gt;Бизнес-цель этапа:&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="20" y="942" width="200" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-107" value="" style="rounded=1;fillColor=#7B5EA7;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="190" y="945" width="18" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-108" value="Портал самообслуживания и скорость решений (S1)" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="214" y="942" width="330" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-109" value="" style="rounded=1;fillColor=#1F77B4;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="560" y="945" width="18" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-110" value="Независимое развитие и масштабирование (S2–S4)" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="584" y="942" width="330" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-111" value="" style="rounded=1;fillColor=#2E8B57;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="930" y="945" width="18" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-112" value="Качество мед- и финсервисов, регуляторика (S5)" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="954" y="942" width="330" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-113" value="" style="rounded=1;fillColor=#D79B00;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="1300" y="945" width="18" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="roadmap-114" value="Надёжность и затраты, облако (S6)" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="1324" y="942" width="330" height="20" as="geometry"/>
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>
