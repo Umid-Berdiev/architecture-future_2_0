@@ -1,0 +1,35 @@
+$ terraform apply lab.tfplan
+yandex_vpc_gateway.nat: Creating...
+yandex_storage_bucket.raw: Creating...
+yandex_vpc_security_group.bastion: Creating...
+yandex_compute_disk.data: Creating...
+
+Error: Error while requesting API to create VPC Gateway: rpc error: code = PermissionDenied desc = Operation is not permitted in the folder
+
+  with yandex_vpc_gateway.nat,
+  on main.tf line 38, in resource "yandex_vpc_gateway" "nat":
+  38: resource "yandex_vpc_gateway" "nat" {
+
+
+Error: error while requesting API to create security group: rpc error: code = PermissionDenied desc = Operation is not permitted in the folder
+
+  with yandex_vpc_security_group.bastion,
+  on main.tf line 67, in resource "yandex_vpc_security_group" "bastion":
+  67: resource "yandex_vpc_security_group" "bastion" {
+
+
+Error: Error while requesting API to create disk: rpc error: code = PermissionDenied desc = Permission denied to folder <folder-id>
+
+  with yandex_compute_disk.data,
+  on main.tf line 239, in resource "yandex_compute_disk" "data":
+ 239: resource "yandex_compute_disk" "data" {
+
+
+Error: error creating Storage S3 Bucket: rpc error: code = PermissionDenied desc = Access Denied
+
+  with yandex_storage_bucket.raw,
+  on main.tf line 298, in resource "yandex_storage_bucket" "raw":
+ 298: resource "yandex_storage_bucket" "raw" {
+
+# Причина: платёжный аккаунт account-cascade-3803 привязан к облаку, но не активирован (active=false, balance=0).
+# Бесплатные ресурсы (сеть, сервисный аккаунт, роль, random_id) были созданы и затем удалены: см. destroy.log.

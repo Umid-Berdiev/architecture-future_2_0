@@ -49,3 +49,15 @@ python3 tools/diagram/gen_radar_table.py Task3   # also regenerates the radar .d
 python3 tools/diagram/gen_roadmap.py Task3
 python3 tools/diagram/render.py Task3/*.drawio
 ```
+
+## Task 4: deployment diagram and log rendering
+
+`gen_deploy.py` draws the deployment automation diagram (manual bootstrap vs Terraform-managed resources, with the
+Terraform dependency graph); the PNG is published as `Task4/diagram.png`. `../render_log.py` renders a command log to
+a PNG with headless Chrome, used for `Task4/plan.png` and `Task4/apply-attempt.png`.
+
+```bash
+python3 tools/diagram/gen_deploy.py Task4 && python3 tools/diagram/render.py Task4/deployment.drawio \
+  && mv Task4/deployment-1-deployment.png Task4/diagram.png
+python3 tools/render_log.py Task4/plan.log Task4/plan.png "terraform plan"
+```

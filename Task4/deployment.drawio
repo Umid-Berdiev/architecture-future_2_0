@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device" pages="1">
+ <diagram name="deployment" id="deployment">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+   <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="deployment-1" value="&lt;b&gt;Диаграмма автоматизации развёртывания — landing zone домена «Будущего 2.0» в Yandex Cloud&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=16;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+     <mxGeometry x="20" y="10" width="1700" height="30" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-2" value="&lt;i&gt;Серое — создаётся вручную один раз (bootstrap); жёлтое — рабочее место инженера и конвейер; синее — ресурсы, которыми управляет Terraform (Task4/main.tf); белое — вне рамок задания. Синие стрелки — зависимости ресурсов в графе Terraform; красные — ход выполнения.&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="20" y="40" width="1700" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-3" value="Создаётся вручную (bootstrap, один раз)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=2;align=left;verticalAlign=top;spacing=8;fontSize=12;fontStyle=1;fontColor=#333333;arcSize=4;dashed=1;" vertex="1" parent="1">
+     <mxGeometry x="20" y="100" width="340" height="560" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-4" value="&lt;b&gt;Организация и платёжный аккаунт&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;консоль Yandex Cloud, договор&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="140" width="300" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-5" value="&lt;b&gt;Облако и каталог (folder)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;по одному каталогу на домен и среду&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="210" width="300" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-6" value="&lt;b&gt;Учётная запись оператора / сервисный аккаунт Terraform&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yc init → OAuth; роли editor, vpc.admin, storage.admin, iam.serviceAccounts.admin&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="280" width="300" height="64" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-7" value="&lt;b&gt;SSH-ключ администратора&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;ssh-keygen; публичная часть — в tfvars&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="358" width="300" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-8" value="&lt;b&gt;Квоты и бюджет каталога&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;лимит vCPU/дисков, бюджет с уведомлением&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="428" width="300" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-9" value="&lt;b&gt;Бакет для remote state (опц.)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;для команды; в задании — локальный state&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="498" width="300" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-10" value="&lt;b&gt;Зеркало провайдеров ~/.terraformrc&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;terraform-mirror.yandexcloud.net&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="40" y="568" width="300" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-11" value="Рабочее место инженера / CI-конвейер" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBE6;strokeColor=#D6B656;strokeWidth=2;align=left;verticalAlign=top;spacing=8;fontSize=12;fontStyle=1;fontColor=#333333;arcSize=4;dashed=0;" vertex="1" parent="1">
+     <mxGeometry x="400" y="100" width="300" height="560" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-12" value="&lt;b&gt;Код инфраструктуры&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;versions.tf · variables.tf · main.tf · outputs.tf · terraform.tfvars&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="140" width="260" height="64" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-13" value="&lt;b&gt;Окружение запуска&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;YC_TOKEN = yc iam create-token; YC_CLOUD_ID; YC_FOLDER_ID&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="220" width="260" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-14" value="&lt;b&gt;terraform init&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;провайдеры yandex, random из зеркала; lock-файл&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="300" width="260" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-15" value="&lt;b&gt;terraform plan&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;граф ресурсов, diff с состоянием&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="372" width="260" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-16" value="&lt;b&gt;terraform apply&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;создание ресурсов по графу зависимостей&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="444" width="260" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-17" value="&lt;b&gt;terraform.tfstate&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;локально, в .gitignore; outputs&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="516" width="260" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-18" value="&lt;b&gt;terraform destroy&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;снос лабораторной среды после скриншота&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="420" y="588" width="260" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-19" value="Управляется Terraform — каталог домена в Yandex Cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F8FE;strokeColor=#6C8EBF;strokeWidth=2;align=left;verticalAlign=top;spacing=8;fontSize=12;fontStyle=1;fontColor=#333333;arcSize=4;dashed=0;" vertex="1" parent="1">
+     <mxGeometry x="740" y="100" width="960" height="580" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-20" value="&lt;b&gt;data: образ ОС&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_compute_image: ubuntu-2204-lts&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="760" y="140" width="200" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-21" value="&lt;b&gt;Сервисный аккаунт VM&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_iam_service_account + роль storage.editor&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="980" y="140" width="220" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-22" value="&lt;b&gt;random_id&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;суффикс имени бакета&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1220" y="140" width="140" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-23" value="&lt;b&gt;Object Storage: lakehouse-raw&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_storage_bucket: STANDARD, лимит 10 ГБ, без анонимного доступа&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1380" y="140" width="300" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-24" value="&lt;b&gt;VPC Network&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_vpc_network&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="760" y="230" width="200" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-25" value="&lt;b&gt;NAT Gateway&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_vpc_gateway: shared_egress_gateway&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="980" y="230" width="220" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-26" value="&lt;b&gt;Route table 0.0.0.0/0 → NAT&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_vpc_route_table&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1220" y="230" width="200" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-27" value="Подсети (по одной на зону доступности)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6C8EBF;strokeWidth=1;align=left;verticalAlign=top;spacing=6;fontSize=10;fontStyle=2;fontColor=#555555;dashed=1;dashPattern=4 3;arcSize=6;" vertex="1" parent="1">
+     <mxGeometry x="760" y="310" width="420" height="90" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-28" value="&lt;b&gt;Subnet ru-central1-a&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;10.10.1.0/24, route table → NAT&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="770" y="334" width="195" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-29" value="&lt;b&gt;Subnet ru-central1-b&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;10.10.2.0/24, route table → NAT&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="975" y="334" width="195" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-30" value="Группы безопасности" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6C8EBF;strokeWidth=1;align=left;verticalAlign=top;spacing=6;fontSize=10;fontStyle=2;fontColor=#555555;dashed=1;dashPattern=4 3;arcSize=6;" vertex="1" parent="1">
+     <mxGeometry x="1220" y="310" width="460" height="90" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-31" value="&lt;b&gt;SG bastion&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;22/tcp от admin_cidrs; egress any&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1230" y="334" width="140" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-32" value="&lt;b&gt;SG app&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;22 от SG bastion; 8080 из сети; self&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1380" y="334" width="140" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-33" value="&lt;b&gt;SG data&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;22 от SG bastion; 8123, 9000 от SG app&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1530" y="334" width="140" height="56" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-34" value="Виртуальные машины (standard-v3, preemptible в dev, cloud-init: пользователь + SSH-ключ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6C8EBF;strokeWidth=1;align=left;verticalAlign=top;spacing=6;fontSize=10;fontStyle=2;fontColor=#555555;dashed=1;dashPattern=4 3;arcSize=6;" vertex="1" parent="1">
+     <mxGeometry x="760" y="430" width="920" height="150" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-35" value="&lt;b&gt;VM bastion — публичный IP&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;2 vCPU 20 %, 2 ГБ, boot 20 ГБ HDD; zone a; nat = true&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="770" y="470" width="210" height="70" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-36" value="&lt;b&gt;VM app-1 (приватная)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;2 vCPU 20 %, 2 ГБ, boot 20 ГБ; zone a; egress через NAT&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1000" y="470" width="210" height="70" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-37" value="&lt;b&gt;VM app-2 (приватная)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;2 vCPU 20 %, 2 ГБ, boot 20 ГБ; zone b; egress через NAT&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1230" y="470" width="210" height="70" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-38" value="&lt;b&gt;VM data (приватная)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;2 vCPU 20 %, 4 ГБ, boot 20 ГБ; zone a; SA → бакет&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1460" y="470" width="210" height="70" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-39" value="&lt;b&gt;Disk data 50 ГБ network-hdd&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;yandex_compute_disk; auto_delete = false&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1460" y="600" width="210" height="50" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-40" value="&lt;b&gt;outputs: IP bastion, приватные IP, ID сети/подсетей/NAT, имя бакета, команда ssh -J&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="760" y="610" width="560" height="40" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-41" value="Вне рамок Task 4 (следующие шаги)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;strokeWidth=2;align=left;verticalAlign=top;spacing=8;fontSize=12;fontStyle=1;fontColor=#333333;arcSize=4;dashed=1;" vertex="1" parent="1">
+     <mxGeometry x="740" y="710" width="960" height="90" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-42" value="&lt;b&gt;Настройка ПО на VM&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;Ansible / cloud-init: ClickHouse на data, сервисы домена на app&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="760" y="740" width="300" height="46" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-43" value="&lt;b&gt;Managed-сервисы домена&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;Kafka, PostgreSQL, Kubernetes — отдельные модули&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1080" y="740" width="280" height="46" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-44" value="&lt;b&gt;DNS, TLS, мониторинг&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:9px;color:#555555'&gt;Cloud DNS, Certificate Manager, Monitoring&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=center;fontSize=10;fontColor=#333333;arcSize=10;" vertex="1" parent="1">
+     <mxGeometry x="1380" y="740" width="300" height="46" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-45" value="токен, ID облака и каталога" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#999999;strokeWidth=1.2;dashed=1;dashPattern=4 3;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-6" target="deployment-13">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-46" value="путь к публичному ключу" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#999999;strokeWidth=1.2;dashed=1;dashPattern=4 3;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-7" target="deployment-12">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="380" y="386"/>
+       <mxPoint x="380" y="191"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-47" value="источник провайдеров" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#999999;strokeWidth=1.2;dashed=1;dashPattern=4 3;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-10" target="deployment-14">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="390" y="596"/>
+       <mxPoint x="390" y="328"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-48" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-12" target="deployment-14">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="550" y="212"/>
+       <mxPoint x="550" y="290"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-49" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-13" target="deployment-14">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-50" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-14" target="deployment-15">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-51" value="утверждение" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-15" target="deployment-16">
+     <mxGeometry relative="1" as="geometry" x="0" y="0"/>
+    </mxCell>
+    <mxCell id="deployment-52" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-16" target="deployment-17">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-17" target="deployment-18">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-54" value="Yandex Cloud API (yc provider)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#B85450;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-16" target="deployment-24">
+     <mxGeometry relative="1" as="geometry" x="0.8" y="0">
+      <Array as="points">
+       <mxPoint x="720" y="472"/>
+       <mxPoint x="720" y="255"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-55" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-24" target="deployment-26">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="860" y="220"/>
+       <mxPoint x="1320" y="220"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-25" target="deployment-26">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-57" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-24" target="deployment-28">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-58" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-26" target="deployment-29">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="1320" y="300"/>
+       <mxPoint x="1112" y="300"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-59" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.9;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-24" target="deployment-31">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="940" y="300"/>
+       <mxPoint x="1300" y="300"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-60" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-31" target="deployment-32">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-61" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-32" target="deployment-33">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-62" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-28" target="deployment-35">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-63" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-28" target="deployment-36">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="906" y="415"/>
+       <mxPoint x="1063" y="415"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-64" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-29" target="deployment-37">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="1112" y="420"/>
+       <mxPoint x="1293" y="420"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-65" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.9;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-28" target="deployment-38">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="945" y="410"/>
+       <mxPoint x="1502" y="410"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-66" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-31" target="deployment-35">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="1300" y="405"/>
+       <mxPoint x="938" y="405"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-67" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-32" target="deployment-37">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="1450" y="425"/>
+       <mxPoint x="1377" y="425"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-68" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-33" target="deployment-38">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-69" value="image_id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-20" target="deployment-35">
+     <mxGeometry relative="1" as="geometry" x="0.5" y="0">
+      <Array as="points">
+       <mxPoint x="750" y="165"/>
+       <mxPoint x="750" y="505"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-70" value="service_account_id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-21" target="deployment-38">
+     <mxGeometry relative="1" as="geometry" x="0.6" y="0">
+      <Array as="points">
+       <mxPoint x="1090" y="125"/>
+       <mxPoint x="1690" y="125"/>
+       <mxPoint x="1690" y="460"/>
+       <mxPoint x="1649" y="460"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-71" value="роль storage.editor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-21" target="deployment-23">
+     <mxGeometry relative="1" as="geometry" x="-0.5" y="12">
+      <Array as="points">
+       <mxPoint x="1370" y="175"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-72" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-22" target="deployment-23">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-73" value="secondary_disk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-39" target="deployment-38">
+     <mxGeometry relative="1" as="geometry" x="0" y="0"/>
+    </mxCell>
+    <mxCell id="deployment-74" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-35" target="deployment-40">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="deployment-75" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#6C8EBF;strokeWidth=1.2;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-23" target="deployment-40">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="1530" y="590"/>
+       <mxPoint x="1264" y="590"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-76" value="после apply" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#999999;strokeWidth=1.2;dashed=1;dashPattern=4 3;fontSize=9;fontColor=#555555;labelBackgroundColor=#FFFFFF;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="deployment-38" target="deployment-42">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="1523" y="700"/>
+       <mxPoint x="910" y="700"/>
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="deployment-77" value="&lt;b&gt;Что не автоматизируется и почему.&lt;/b&gt; Организация, биллинг, облако и каталог создаются один раз и требуют договора и прав владельца; учётная запись Terraform и её роли — вопрос доверия, их выдаёт администратор; SSH-ключ генерируется на стороне администратора и в репозиторий не попадает; квоты и бюджет — защита от неожиданных затрат; бакет для state нужен раньше первого apply." style="text;html=1;align=left;verticalAlign=top;fontSize=10;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+     <mxGeometry x="20" y="700" width="680" height="90" as="geometry"/>
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>
