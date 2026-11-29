@@ -1,0 +1,11 @@
+# LocalStack community edition: a local AWS API emulator for the Terraform demo.
+#   docker compose up -d && terraform init && terraform apply
+services:
+  localstack:
+    image: localstack/localstack:4.6  # community edition; newer "latest" tags require a license token
+    container_name: future20-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=ec2,s3,iam,sts
+      - DEBUG=0

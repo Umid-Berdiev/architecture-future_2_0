@@ -52,7 +52,7 @@ python3 tools/diagram/render.py Task3/*.drawio
 
 ## Task 4: deployment diagram and log rendering
 
-`gen_deploy.py` draws the deployment automation diagram (manual bootstrap vs Terraform-managed resources, with the
+`gen_deploy.py` (Yandex Cloud) and `gen_deploy_localstack.py` (AWS provider against LocalStack) draw the deployment automation diagrams (manual bootstrap vs Terraform-managed resources, with the
 Terraform dependency graph); the PNG is published as `Task4/diagram.png`. `../render_log.py` renders a command log to
 a PNG with headless Chrome, used for `Task4/plan.png` and `Task4/apply-attempt.png`.
 

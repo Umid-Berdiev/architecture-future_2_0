@@ -1,0 +1,1348 @@
+$ terraform destroy -auto-approve
+random_id.bucket: Refreshing state... [id=mlCD]
+data.aws_ami.os: Reading...
+aws_key_pair.admin: Refreshing state... [id=future20-fintech-dev-admin]
+aws_eip.nat: Refreshing state... [id=eipalloc-072a3e371aa642ff8]
+aws_vpc.this: Refreshing state... [id=vpc-cd243c89116bdfe72]
+aws_iam_role.vm: Refreshing state... [id=future20-fintech-dev-role-vm]
+aws_ebs_volume.data: Refreshing state... [id=vol-8c0fa50cceecb61fb]
+aws_s3_bucket.raw: Refreshing state... [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_iam_instance_profile.vm: Refreshing state... [id=future20-fintech-dev-profile-vm]
+data.aws_ami.os: Read complete after 0s [id=ami-03cf127a]
+aws_internet_gateway.this: Refreshing state... [id=igw-b9139eff7f3fc7555]
+aws_subnet.public: Refreshing state... [id=subnet-97a02ce27cd44dbd1]
+aws_subnet.private["eu-central-1b"]: Refreshing state... [id=subnet-dfd16163f58a33259]
+aws_subnet.private["eu-central-1a"]: Refreshing state... [id=subnet-c901c74d23d4bd0df]
+aws_security_group.bastion: Refreshing state... [id=sg-555d2b86118fcc1b0]
+aws_nat_gateway.this: Refreshing state... [id=nat-286d1f3b75253eb0a]
+aws_route_table.public: Refreshing state... [id=rtb-6041cc224c86803c5]
+aws_security_group.app: Refreshing state... [id=sg-a5419d03050e6e8ed]
+aws_instance.bastion: Refreshing state... [id=i-10a3ed986b8751831]
+aws_route_table.private: Refreshing state... [id=rtb-ca10b013904efb0f3]
+aws_route_table_association.public: Refreshing state... [id=rtbassoc-5d1a199b60e78fab9]
+aws_route_table_association.private["eu-central-1a"]: Refreshing state... [id=rtbassoc-0a2ca86effd1aa48b]
+aws_route_table_association.private["eu-central-1b"]: Refreshing state... [id=rtbassoc-f24f0dae01e36278f]
+aws_security_group.data: Refreshing state... [id=sg-779536761255e8c0e]
+aws_instance.app[0]: Refreshing state... [id=i-b5a334ed9d08218b8]
+aws_instance.app[1]: Refreshing state... [id=i-3736afc680b02d664]
+aws_iam_role_policy.vm_bucket: Refreshing state... [id=future20-fintech-dev-role-vm:future20-fintech-dev-policy-lakehouse-raw]
+aws_s3_bucket_versioning.raw: Refreshing state... [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_s3_bucket_public_access_block.raw: Refreshing state... [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_instance.data: Refreshing state... [id=i-3981409e12a649a6f]
+aws_volume_attachment.data: Refreshing state... [id=vai-927812154]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # aws_ebs_volume.data will be destroyed
+  - resource "aws_ebs_volume" "data" {
+      - arn                        = "arn:aws:ec2:eu-central-1::volume/vol-8c0fa50cceecb61fb" -> null
+      - availability_zone          = "eu-central-1a" -> null
+      - create_time                = "2026-11-29T14:53:14Z" -> null
+      - encrypted                  = false -> null
+      - final_snapshot             = false -> null
+      - id                         = "vol-8c0fa50cceecb61fb" -> null
+      - iops                       = 3000 -> null
+      - multi_attach_enabled       = false -> null
+      - region                     = "eu-central-1" -> null
+      - size                       = 50 -> null
+      - tags                       = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-data-volume"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "data"
+        } -> null
+      - tags_all                   = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-data-volume"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "data"
+        } -> null
+      - throughput                 = 0 -> null
+      - type                       = "gp3" -> null
+      - volume_initialization_rate = 0 -> null
+        # (3 unchanged attributes hidden)
+    }
+
+  # aws_eip.nat will be destroyed
+  - resource "aws_eip" "nat" {
+      - allocation_id            = "eipalloc-072a3e371aa642ff8" -> null
+      - arn                      = "arn:aws:ec2:eu-central-1::elastic-ip/eipalloc-072a3e371aa642ff8" -> null
+      - association_id           = "eipassoc-c547d6d8fa2d43554" -> null
+      - domain                   = "vpc" -> null
+      - id                       = "eipalloc-072a3e371aa642ff8" -> null
+      - network_interface        = "eni-02605578216d41f8e" -> null
+      - private_dns              = "ip-10-185-163-67.eu-central-1.compute.internal" -> null
+      - private_ip               = "10.185.163.67" -> null
+      - public_dns               = "ec2-127-66-167-33.eu-central-1.compute.amazonaws.com" -> null
+      - public_ip                = "127.66.167.33" -> null
+      - region                   = "eu-central-1" -> null
+      - tags                     = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-nat-eip"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all                 = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-nat-eip"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+        # (8 unchanged attributes hidden)
+    }
+
+  # aws_iam_instance_profile.vm will be destroyed
+  - resource "aws_iam_instance_profile" "vm" {
+      - arn         = "arn:aws:iam::000000000000:instance-profile/future20-fintech-dev-profile-vm" -> null
+      - create_date = "2026-11-29T14:53:14Z" -> null
+      - id          = "future20-fintech-dev-profile-vm" -> null
+      - name        = "future20-fintech-dev-profile-vm" -> null
+      - path        = "/" -> null
+      - role        = "future20-fintech-dev-role-vm" -> null
+      - tags        = {} -> null
+      - tags_all    = {} -> null
+      - unique_id   = "rj22937fxcc7gfr22r4k" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_iam_role.vm will be destroyed
+  - resource "aws_iam_role" "vm" {
+      - arn                   = "arn:aws:iam::000000000000:role/future20-fintech-dev-role-vm" -> null
+      - assume_role_policy    = jsonencode(
+            {
+              - Statement = [
+                  - {
+                      - Action    = "sts:AssumeRole"
+                      - Effect    = "Allow"
+                      - Principal = {
+                          - Service = "ec2.amazonaws.com"
+                        }
+                    },
+                ]
+              - Version   = "2012-10-17"
+            }
+        ) -> null
+      - create_date           = "2026-11-29T14:53:14Z" -> null
+      - force_detach_policies = false -> null
+      - id                    = "future20-fintech-dev-role-vm" -> null
+      - managed_policy_arns   = [] -> null
+      - max_session_duration  = 3600 -> null
+      - name                  = "future20-fintech-dev-role-vm" -> null
+      - path                  = "/" -> null
+      - tags                  = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all              = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - unique_id             = "AROAQAAAAAAAJWANEEAMU" -> null
+        # (3 unchanged attributes hidden)
+
+      - inline_policy {
+          - name   = "future20-fintech-dev-policy-lakehouse-raw" -> null
+          - policy = jsonencode(
+                {
+                  - Statement = [
+                      - {
+                          - Action   = [
+                              - "s3:ListBucket",
+                              - "s3:GetObject",
+                              - "s3:PutObject",
+                              - "s3:DeleteObject",
+                            ]
+                          - Effect   = "Allow"
+                          - Resource = [
+                              - "arn:aws:s3:::future20-fintech-dev-lakehouse-raw-9a5083",
+                              - "arn:aws:s3:::future20-fintech-dev-lakehouse-raw-9a5083/*",
+                            ]
+                        },
+                    ]
+                  - Version   = "2012-10-17"
+                }
+            ) -> null
+        }
+    }
+
+  # aws_iam_role_policy.vm_bucket will be destroyed
+  - resource "aws_iam_role_policy" "vm_bucket" {
+      - id          = "future20-fintech-dev-role-vm:future20-fintech-dev-policy-lakehouse-raw" -> null
+      - name        = "future20-fintech-dev-policy-lakehouse-raw" -> null
+      - policy      = jsonencode(
+            {
+              - Statement = [
+                  - {
+                      - Action   = [
+                          - "s3:ListBucket",
+                          - "s3:GetObject",
+                          - "s3:PutObject",
+                          - "s3:DeleteObject",
+                        ]
+                      - Effect   = "Allow"
+                      - Resource = [
+                          - "arn:aws:s3:::future20-fintech-dev-lakehouse-raw-9a5083",
+                          - "arn:aws:s3:::future20-fintech-dev-lakehouse-raw-9a5083/*",
+                        ]
+                    },
+                ]
+              - Version   = "2012-10-17"
+            }
+        ) -> null
+      - role        = "future20-fintech-dev-role-vm" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_instance.app[0] will be destroyed
+  - resource "aws_instance" "app" {
+      - ami                                  = "ami-03cf127a" -> null
+      - arn                                  = "arn:aws:ec2:eu-central-1::instance/i-b5a334ed9d08218b8" -> null
+      - associate_public_ip_address          = false -> null
+      - availability_zone                    = "eu-central-1a" -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - force_destroy                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - iam_instance_profile                 = "future20-fintech-dev-profile-vm" -> null
+      - id                                   = "i-b5a334ed9d08218b8" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.small" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - key_name                             = "future20-fintech-dev-admin" -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-c1cae4c6bbad8bd30" -> null
+      - private_dns                          = "ip-10-10-1-5.eu-central-1.compute.internal" -> null
+      - private_ip                           = "10.10.1.5" -> null
+      - public_dns                           = "None" -> null
+      - region                               = "eu-central-1" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-c901c74d23d4bd0df" -> null
+      - tags                                 = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-app-1"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "app"
+        } -> null
+      - tags_all                             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-app-1"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "app"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [] -> null
+        # (8 unchanged attributes hidden)
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 1 -> null
+          - http_tokens                 = "optional" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - primary_network_interface {
+          - delete_on_termination = true -> null
+          - network_interface_id  = "eni-c1cae4c6bbad8bd30" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/sda1" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {} -> null
+          - tags_all              = {} -> null
+          - throughput            = 0 -> null
+          - volume_id             = "vol-28a6e05ce6968e54a" -> null
+          - volume_size           = 20 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # aws_instance.app[1] will be destroyed
+  - resource "aws_instance" "app" {
+      - ami                                  = "ami-03cf127a" -> null
+      - arn                                  = "arn:aws:ec2:eu-central-1::instance/i-3736afc680b02d664" -> null
+      - associate_public_ip_address          = false -> null
+      - availability_zone                    = "eu-central-1b" -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - force_destroy                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - iam_instance_profile                 = "future20-fintech-dev-profile-vm" -> null
+      - id                                   = "i-3736afc680b02d664" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.small" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - key_name                             = "future20-fintech-dev-admin" -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-7f7bdd47467023916" -> null
+      - private_dns                          = "ip-10-10-2-4.eu-central-1.compute.internal" -> null
+      - private_ip                           = "10.10.2.4" -> null
+      - public_dns                           = "None" -> null
+      - region                               = "eu-central-1" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-dfd16163f58a33259" -> null
+      - tags                                 = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-app-2"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "app"
+        } -> null
+      - tags_all                             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-app-2"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "app"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [] -> null
+        # (8 unchanged attributes hidden)
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 1 -> null
+          - http_tokens                 = "optional" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - primary_network_interface {
+          - delete_on_termination = true -> null
+          - network_interface_id  = "eni-7f7bdd47467023916" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/sda1" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {} -> null
+          - tags_all              = {} -> null
+          - throughput            = 0 -> null
+          - volume_id             = "vol-36681e2a50bd412ac" -> null
+          - volume_size           = 20 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # aws_instance.bastion will be destroyed
+  - resource "aws_instance" "bastion" {
+      - ami                                  = "ami-03cf127a" -> null
+      - arn                                  = "arn:aws:ec2:eu-central-1::instance/i-10a3ed986b8751831" -> null
+      - associate_public_ip_address          = true -> null
+      - availability_zone                    = "eu-central-1a" -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - force_destroy                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - id                                   = "i-10a3ed986b8751831" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.micro" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - key_name                             = "future20-fintech-dev-admin" -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-94ed21318db396cd6" -> null
+      - private_dns                          = "ip-10-10-0-4.eu-central-1.compute.internal" -> null
+      - private_ip                           = "10.10.0.4" -> null
+      - public_dns                           = "ec2-54-214-163-209.eu-central-1.compute.amazonaws.com" -> null
+      - public_ip                            = "54.214.163.209" -> null
+      - region                               = "eu-central-1" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-97a02ce27cd44dbd1" -> null
+      - tags                                 = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-bastion"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "bastion"
+        } -> null
+      - tags_all                             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-bastion"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "bastion"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [] -> null
+        # (8 unchanged attributes hidden)
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 1 -> null
+          - http_tokens                 = "optional" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - primary_network_interface {
+          - delete_on_termination = true -> null
+          - network_interface_id  = "eni-94ed21318db396cd6" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/sda1" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {} -> null
+          - tags_all              = {} -> null
+          - throughput            = 0 -> null
+          - volume_id             = "vol-d482b3c7a63966bfd" -> null
+          - volume_size           = 20 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # aws_instance.data will be destroyed
+  - resource "aws_instance" "data" {
+      - ami                                  = "ami-03cf127a" -> null
+      - arn                                  = "arn:aws:ec2:eu-central-1::instance/i-3981409e12a649a6f" -> null
+      - associate_public_ip_address          = false -> null
+      - availability_zone                    = "eu-central-1a" -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - force_destroy                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - iam_instance_profile                 = "future20-fintech-dev-profile-vm" -> null
+      - id                                   = "i-3981409e12a649a6f" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.medium" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - key_name                             = "future20-fintech-dev-admin" -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-ba81f526397c520c1" -> null
+      - private_dns                          = "ip-10-10-1-4.eu-central-1.compute.internal" -> null
+      - private_ip                           = "10.10.1.4" -> null
+      - public_dns                           = "None" -> null
+      - region                               = "eu-central-1" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-c901c74d23d4bd0df" -> null
+      - tags                                 = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-data"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "data"
+        } -> null
+      - tags_all                             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-data"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "data"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = <<-EOT
+            #cloud-config
+            users:
+              - name: ubuntu
+                groups: sudo
+                shell: /bin/bash
+                sudo: ['ALL=(ALL) NOPASSWD:ALL']
+                ssh_authorized_keys:
+                  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab
+        EOT -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [] -> null
+        # (8 unchanged attributes hidden)
+
+      - ebs_block_device {
+          - delete_on_termination = false -> null
+          - device_name           = "/dev/sdf" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {
+              - "CostCenter"  = "fintech-domain"
+              - "Environment" = "dev"
+              - "ManagedBy"   = "terraform"
+              - "Name"        = "future20-fintech-dev-data-volume"
+              - "Owner"       = "platform-team"
+              - "Project"     = "future20-fintech"
+              - "Tier"        = "data"
+            } -> null
+          - tags_all              = {
+              - "CostCenter"  = "fintech-domain"
+              - "Environment" = "dev"
+              - "ManagedBy"   = "terraform"
+              - "Name"        = "future20-fintech-dev-data-volume"
+              - "Owner"       = "platform-team"
+              - "Project"     = "future20-fintech"
+              - "Tier"        = "data"
+            } -> null
+          - throughput            = 0 -> null
+          - volume_id             = "vol-8c0fa50cceecb61fb" -> null
+          - volume_size           = 50 -> null
+          - volume_type           = "gp3" -> null
+            # (2 unchanged attributes hidden)
+        }
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 1 -> null
+          - http_tokens                 = "optional" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - primary_network_interface {
+          - delete_on_termination = true -> null
+          - network_interface_id  = "eni-ba81f526397c520c1" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/sda1" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {} -> null
+          - tags_all              = {} -> null
+          - throughput            = 0 -> null
+          - volume_id             = "vol-728207fe699616b15" -> null
+          - volume_size           = 20 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # aws_internet_gateway.this will be destroyed
+  - resource "aws_internet_gateway" "this" {
+      - arn      = "arn:aws:ec2:eu-central-1:000000000000:internet-gateway/igw-b9139eff7f3fc7555" -> null
+      - id       = "igw-b9139eff7f3fc7555" -> null
+      - owner_id = "000000000000" -> null
+      - region   = "eu-central-1" -> null
+      - tags     = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-igw"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-igw"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id   = "vpc-cd243c89116bdfe72" -> null
+    }
+
+  # aws_key_pair.admin will be destroyed
+  - resource "aws_key_pair" "admin" {
+      - arn             = "arn:aws:ec2:eu-central-1::key-pair/future20-fintech-dev-admin" -> null
+      - fingerprint     = "a0:72:ac:b1:e0:1e:9b:11:e2:a4:ea:00:12:14:5d:9f:3c:07:19:d7:90:eb:1a:c9:cb:b8:3f:74:f7:ff:0c:03" -> null
+      - id              = "future20-fintech-dev-admin" -> null
+      - key_name        = "future20-fintech-dev-admin" -> null
+      - key_pair_id     = "key-9ea216489a005f2b9" -> null
+      - public_key      = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRoH3mOwQRWM5Nrxx71Mv3k6GCMJ9REpQp9TQmTpafU future20-lab" -> null
+      - region          = "eu-central-1" -> null
+      - tags            = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all        = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+        # (2 unchanged attributes hidden)
+    }
+
+  # aws_nat_gateway.this will be destroyed
+  - resource "aws_nat_gateway" "this" {
+      - allocation_id                  = "eipalloc-072a3e371aa642ff8" -> null
+      - connectivity_type              = "public" -> null
+      - id                             = "nat-286d1f3b75253eb0a" -> null
+      - region                         = "eu-central-1" -> null
+      - regional_nat_gateway_address   = [] -> null
+      - secondary_allocation_ids       = [] -> null
+      - secondary_private_ip_addresses = [] -> null
+      - subnet_id                      = "subnet-97a02ce27cd44dbd1" -> null
+      - tags                           = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-nat"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all                       = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-nat"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id                         = "vpc-cd243c89116bdfe72" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_route_table.private will be destroyed
+  - resource "aws_route_table" "private" {
+      - arn              = "arn:aws:ec2:eu-central-1:000000000000:route-table/rtb-ca10b013904efb0f3" -> null
+      - id               = "rtb-ca10b013904efb0f3" -> null
+      - owner_id         = "000000000000" -> null
+      - propagating_vgws = [] -> null
+      - region           = "eu-central-1" -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - nat_gateway_id             = "nat-286d1f3b75253eb0a"
+                # (12 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-rt-private"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all         = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-rt-private"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id           = "vpc-cd243c89116bdfe72" -> null
+    }
+
+  # aws_route_table.public will be destroyed
+  - resource "aws_route_table" "public" {
+      - arn              = "arn:aws:ec2:eu-central-1:000000000000:route-table/rtb-6041cc224c86803c5" -> null
+      - id               = "rtb-6041cc224c86803c5" -> null
+      - owner_id         = "000000000000" -> null
+      - propagating_vgws = [] -> null
+      - region           = "eu-central-1" -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - gateway_id                 = "igw-b9139eff7f3fc7555"
+                # (12 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-rt-public"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all         = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-rt-public"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id           = "vpc-cd243c89116bdfe72" -> null
+    }
+
+  # aws_route_table_association.private["eu-central-1a"] will be destroyed
+  - resource "aws_route_table_association" "private" {
+      - id             = "rtbassoc-0a2ca86effd1aa48b" -> null
+      - region         = "eu-central-1" -> null
+      - route_table_id = "rtb-ca10b013904efb0f3" -> null
+      - subnet_id      = "subnet-c901c74d23d4bd0df" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_route_table_association.private["eu-central-1b"] will be destroyed
+  - resource "aws_route_table_association" "private" {
+      - id             = "rtbassoc-f24f0dae01e36278f" -> null
+      - region         = "eu-central-1" -> null
+      - route_table_id = "rtb-ca10b013904efb0f3" -> null
+      - subnet_id      = "subnet-dfd16163f58a33259" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_route_table_association.public will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-5d1a199b60e78fab9" -> null
+      - region         = "eu-central-1" -> null
+      - route_table_id = "rtb-6041cc224c86803c5" -> null
+      - subnet_id      = "subnet-97a02ce27cd44dbd1" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_s3_bucket.raw will be destroyed
+  - resource "aws_s3_bucket" "raw" {
+      - arn                         = "arn:aws:s3:::future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - bucket                      = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - bucket_domain_name          = "future20-fintech-dev-lakehouse-raw-9a5083.s3.amazonaws.com" -> null
+      - bucket_namespace            = "global" -> null
+      - bucket_region               = "eu-central-1" -> null
+      - bucket_regional_domain_name = "future20-fintech-dev-lakehouse-raw-9a5083.s3.eu-central-1.amazonaws.com" -> null
+      - force_destroy               = true -> null
+      - hosted_zone_id              = "Z21DNDUVLTQW6Q" -> null
+      - id                          = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - object_lock_enabled         = false -> null
+      - region                      = "eu-central-1" -> null
+      - request_payer               = "BucketOwner" -> null
+      - tags                        = {} -> null
+      - tags_all                    = {} -> null
+        # (3 unchanged attributes hidden)
+
+      - grant {
+          - id          = "75aa57f09aa0c8caeab4f8c24e99d10f8e7faeebf76c078efc7c6caea54ba06a" -> null
+          - permissions = [
+              - "FULL_CONTROL",
+            ] -> null
+          - type        = "CanonicalUser" -> null
+            # (1 unchanged attribute hidden)
+        }
+
+      - server_side_encryption_configuration {
+          - rule {
+              - bucket_key_enabled = false -> null
+
+              - apply_server_side_encryption_by_default {
+                  - sse_algorithm     = "AES256" -> null
+                    # (1 unchanged attribute hidden)
+                }
+            }
+        }
+
+      - versioning {
+          - enabled    = false -> null
+          - mfa_delete = false -> null
+        }
+    }
+
+  # aws_s3_bucket_public_access_block.raw will be destroyed
+  - resource "aws_s3_bucket_public_access_block" "raw" {
+      - block_public_acls       = true -> null
+      - block_public_policy     = true -> null
+      - bucket                  = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - id                      = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - ignore_public_acls      = true -> null
+      - region                  = "eu-central-1" -> null
+      - restrict_public_buckets = true -> null
+    }
+
+  # aws_s3_bucket_versioning.raw will be destroyed
+  - resource "aws_s3_bucket_versioning" "raw" {
+      - bucket                = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - id                    = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+      - region                = "eu-central-1" -> null
+        # (1 unchanged attribute hidden)
+
+      - versioning_configuration {
+          - mfa_delete = "Disabled" -> null
+          - status     = "Suspended" -> null
+        }
+    }
+
+  # aws_security_group.app will be destroyed
+  - resource "aws_security_group" "app" {
+      - arn                    = "arn:aws:ec2:eu-central-1:000000000000:security-group/sg-a5419d03050e6e8ed" -> null
+      - description            = "Application tier: SSH from bastion, app port from inside the VPC" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "Any egress (through NAT)"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-a5419d03050e6e8ed" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = [
+                  - "10.10.0.0/16",
+                ]
+              - description      = "Application port from the domain network"
+              - from_port        = 8080
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 8080
+            },
+          - {
+              - cidr_blocks      = []
+              - description      = "SSH from bastion"
+              - from_port        = 22
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = [
+                  - "sg-555d2b86118fcc1b0",
+                ]
+              - self             = false
+              - to_port          = 22
+            },
+          - {
+              - cidr_blocks      = []
+              - description      = "Traffic between app nodes"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = true
+              - to_port          = 0
+            },
+        ] -> null
+      - name                   = "future20-fintech-dev-sg-app" -> null
+      - owner_id               = "000000000000" -> null
+      - region                 = "eu-central-1" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-sg-app"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all               = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-sg-app"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id                 = "vpc-cd243c89116bdfe72" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_security_group.bastion will be destroyed
+  - resource "aws_security_group" "bastion" {
+      - arn                    = "arn:aws:ec2:eu-central-1:000000000000:security-group/sg-555d2b86118fcc1b0" -> null
+      - description            = "SSH from administrators, unrestricted egress" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "Any egress"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-555d2b86118fcc1b0" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "SSH from admin networks"
+              - from_port        = 22
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 22
+            },
+        ] -> null
+      - name                   = "future20-fintech-dev-sg-bastion" -> null
+      - owner_id               = "000000000000" -> null
+      - region                 = "eu-central-1" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-sg-bastion"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all               = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-sg-bastion"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id                 = "vpc-cd243c89116bdfe72" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_security_group.data will be destroyed
+  - resource "aws_security_group" "data" {
+      - arn                    = "arn:aws:ec2:eu-central-1:000000000000:security-group/sg-779536761255e8c0e" -> null
+      - description            = "Data tier: SSH from bastion, data ports from the app tier only" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "Any egress (through NAT)"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-779536761255e8c0e" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = []
+              - description      = "Data port 8123 from the app tier"
+              - from_port        = 8123
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = [
+                  - "sg-a5419d03050e6e8ed",
+                ]
+              - self             = false
+              - to_port          = 8123
+            },
+          - {
+              - cidr_blocks      = []
+              - description      = "Data port 9000 from the app tier"
+              - from_port        = 9000
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = [
+                  - "sg-a5419d03050e6e8ed",
+                ]
+              - self             = false
+              - to_port          = 9000
+            },
+          - {
+              - cidr_blocks      = []
+              - description      = "SSH from bastion"
+              - from_port        = 22
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = [
+                  - "sg-555d2b86118fcc1b0",
+                ]
+              - self             = false
+              - to_port          = 22
+            },
+        ] -> null
+      - name                   = "future20-fintech-dev-sg-data" -> null
+      - owner_id               = "000000000000" -> null
+      - region                 = "eu-central-1" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-sg-data"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all               = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-sg-data"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - vpc_id                 = "vpc-cd243c89116bdfe72" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # aws_subnet.private["eu-central-1a"] will be destroyed
+  - resource "aws_subnet" "private" {
+      - arn                                            = "arn:aws:ec2:eu-central-1:000000000000:subnet/subnet-c901c74d23d4bd0df" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "eu-central-1a" -> null
+      - availability_zone_id                           = "euc1-az1" -> null
+      - cidr_block                                     = "10.10.1.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-c901c74d23d4bd0df" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = false -> null
+      - owner_id                                       = "000000000000" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "eu-central-1" -> null
+      - tags                                           = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-subnet-eu-central-1a"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "private"
+        } -> null
+      - tags_all                                       = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-subnet-eu-central-1a"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "private"
+        } -> null
+      - vpc_id                                         = "vpc-cd243c89116bdfe72" -> null
+        # (5 unchanged attributes hidden)
+    }
+
+  # aws_subnet.private["eu-central-1b"] will be destroyed
+  - resource "aws_subnet" "private" {
+      - arn                                            = "arn:aws:ec2:eu-central-1:000000000000:subnet/subnet-dfd16163f58a33259" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "eu-central-1b" -> null
+      - availability_zone_id                           = "euc1-az2" -> null
+      - cidr_block                                     = "10.10.2.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-dfd16163f58a33259" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = false -> null
+      - owner_id                                       = "000000000000" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "eu-central-1" -> null
+      - tags                                           = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-subnet-eu-central-1b"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "private"
+        } -> null
+      - tags_all                                       = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-subnet-eu-central-1b"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "private"
+        } -> null
+      - vpc_id                                         = "vpc-cd243c89116bdfe72" -> null
+        # (5 unchanged attributes hidden)
+    }
+
+  # aws_subnet.public will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:eu-central-1:000000000000:subnet/subnet-97a02ce27cd44dbd1" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "eu-central-1a" -> null
+      - availability_zone_id                           = "euc1-az1" -> null
+      - cidr_block                                     = "10.10.0.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-97a02ce27cd44dbd1" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "000000000000" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - region                                         = "eu-central-1" -> null
+      - tags                                           = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-subnet-public"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "public"
+        } -> null
+      - tags_all                                       = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-subnet-public"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+          - "Tier"        = "public"
+        } -> null
+      - vpc_id                                         = "vpc-cd243c89116bdfe72" -> null
+        # (5 unchanged attributes hidden)
+    }
+
+  # aws_volume_attachment.data will be destroyed
+  - resource "aws_volume_attachment" "data" {
+      - device_name = "/dev/sdf" -> null
+      - id          = "vai-927812154" -> null
+      - instance_id = "i-3981409e12a649a6f" -> null
+      - region      = "eu-central-1" -> null
+      - volume_id   = "vol-8c0fa50cceecb61fb" -> null
+    }
+
+  # aws_vpc.this will be destroyed
+  - resource "aws_vpc" "this" {
+      - arn                                  = "arn:aws:ec2:eu-central-1:000000000000:vpc/vpc-cd243c89116bdfe72" -> null
+      - assign_generated_ipv6_cidr_block     = false -> null
+      - cidr_block                           = "10.10.0.0/16" -> null
+      - default_network_acl_id               = "acl-fca3a850df7ddb0f1" -> null
+      - default_route_table_id               = "rtb-1374301345bf4ff1c" -> null
+      - default_security_group_id            = "sg-beebb4d44ae292025" -> null
+      - dhcp_options_id                      = "default" -> null
+      - enable_dns_hostnames                 = true -> null
+      - enable_dns_support                   = true -> null
+      - enable_network_address_usage_metrics = false -> null
+      - id                                   = "vpc-cd243c89116bdfe72" -> null
+      - instance_tenancy                     = "default" -> null
+      - ipv6_netmask_length                  = 0 -> null
+      - main_route_table_id                  = "rtb-1374301345bf4ff1c" -> null
+      - network_firewall_association         = [] -> null
+      - owner_id                             = "000000000000" -> null
+      - region                               = "eu-central-1" -> null
+      - tags                                 = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-vpc"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+      - tags_all                             = {
+          - "CostCenter"  = "fintech-domain"
+          - "Environment" = "dev"
+          - "ManagedBy"   = "terraform"
+          - "Name"        = "future20-fintech-dev-vpc"
+          - "Owner"       = "platform-team"
+          - "Project"     = "future20-fintech"
+        } -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # random_id.bucket will be destroyed
+  - resource "random_id" "bucket" {
+      - b64_std     = "mlCD" -> null
+      - b64_url     = "mlCD" -> null
+      - byte_length = 3 -> null
+      - dec         = "10113155" -> null
+      - hex         = "9a5083" -> null
+      - id          = "mlCD" -> null
+    }
+
+Plan: 0 to add, 0 to change, 29 to destroy.
+
+Changes to Outputs:
+  - app_private_ips    = [
+      - "10.10.1.5",
+      - "10.10.2.4",
+    ] -> null
+  - bastion_public_ip  = "54.214.163.209" -> null
+  - data_private_ip    = "10.10.1.4" -> null
+  - data_volume_id     = "vol-8c0fa50cceecb61fb" -> null
+  - instance_profile   = "future20-fintech-dev-profile-vm" -> null
+  - lakehouse_bucket   = "future20-fintech-dev-lakehouse-raw-9a5083" -> null
+  - nat_gateway_id     = "nat-286d1f3b75253eb0a" -> null
+  - nat_public_ip      = "127.66.167.33" -> null
+  - private_subnet_ids = {
+      - eu-central-1a = "subnet-c901c74d23d4bd0df"
+      - eu-central-1b = "subnet-dfd16163f58a33259"
+    } -> null
+  - public_subnet_id   = "subnet-97a02ce27cd44dbd1" -> null
+  - ssh_via_bastion    = "ssh -J ubuntu@54.214.163.209 ubuntu@10.10.1.4" -> null
+  - vpc_id             = "vpc-cd243c89116bdfe72" -> null
+aws_route_table_association.private["eu-central-1b"]: Destroying... [id=rtbassoc-f24f0dae01e36278f]
+aws_route_table_association.public: Destroying... [id=rtbassoc-5d1a199b60e78fab9]
+aws_iam_role_policy.vm_bucket: Destroying... [id=future20-fintech-dev-role-vm:future20-fintech-dev-policy-lakehouse-raw]
+aws_s3_bucket_public_access_block.raw: Destroying... [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_s3_bucket_versioning.raw: Destroying... [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_route_table_association.private["eu-central-1a"]: Destroying... [id=rtbassoc-0a2ca86effd1aa48b]
+aws_volume_attachment.data: Destroying... [id=vai-927812154]
+aws_instance.bastion: Destroying... [id=i-10a3ed986b8751831]
+aws_instance.app[1]: Destroying... [id=i-3736afc680b02d664]
+aws_instance.app[0]: Destroying... [id=i-b5a334ed9d08218b8]
+aws_iam_role_policy.vm_bucket: Destruction complete after 0s
+aws_s3_bucket_versioning.raw: Destruction complete after 0s
+aws_route_table_association.public: Destruction complete after 0s
+aws_route_table_association.private["eu-central-1a"]: Destruction complete after 0s
+aws_s3_bucket_public_access_block.raw: Destruction complete after 0s
+aws_route_table_association.private["eu-central-1b"]: Destruction complete after 0s
+aws_route_table.public: Destroying... [id=rtb-6041cc224c86803c5]
+aws_route_table.private: Destroying... [id=rtb-ca10b013904efb0f3]
+aws_s3_bucket.raw: Destroying... [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_s3_bucket.raw: Destruction complete after 0s
+random_id.bucket: Destroying... [id=mlCD]
+random_id.bucket: Destruction complete after 0s
+aws_route_table.public: Destruction complete after 0s
+aws_route_table.private: Destruction complete after 0s
+aws_nat_gateway.this: Destroying... [id=nat-286d1f3b75253eb0a]
+aws_instance.app[1]: Still destroying... [id=i-3736afc680b02d664, 10s elapsed]
+aws_instance.bastion: Still destroying... [id=i-10a3ed986b8751831, 10s elapsed]
+aws_instance.app[0]: Still destroying... [id=i-b5a334ed9d08218b8, 10s elapsed]
+aws_volume_attachment.data: Still destroying... [id=vai-927812154, 10s elapsed]
+aws_volume_attachment.data: Destruction complete after 10s
+aws_ebs_volume.data: Destroying... [id=vol-8c0fa50cceecb61fb]
+aws_instance.data: Destroying... [id=i-3981409e12a649a6f]
+aws_instance.bastion: Destruction complete after 10s
+aws_instance.app[1]: Destruction complete after 10s
+aws_instance.app[0]: Destruction complete after 10s
+aws_nat_gateway.this: Still destroying... [id=nat-286d1f3b75253eb0a, 10s elapsed]
+aws_ebs_volume.data: Still destroying... [id=vol-8c0fa50cceecb61fb, 10s elapsed]
+aws_instance.data: Still destroying... [id=i-3981409e12a649a6f, 10s elapsed]
+aws_ebs_volume.data: Destruction complete after 10s
+aws_instance.data: Destruction complete after 10s
+aws_iam_instance_profile.vm: Destroying... [id=future20-fintech-dev-profile-vm]
+aws_subnet.private["eu-central-1a"]: Destroying... [id=subnet-c901c74d23d4bd0df]
+aws_key_pair.admin: Destroying... [id=future20-fintech-dev-admin]
+aws_subnet.private["eu-central-1b"]: Destroying... [id=subnet-dfd16163f58a33259]
+aws_security_group.data: Destroying... [id=sg-779536761255e8c0e]
+aws_key_pair.admin: Destruction complete after 0s
+aws_iam_instance_profile.vm: Destruction complete after 0s
+aws_subnet.private["eu-central-1b"]: Destruction complete after 0s
+aws_subnet.private["eu-central-1a"]: Destruction complete after 0s
+aws_security_group.data: Destruction complete after 0s
+aws_iam_role.vm: Destroying... [id=future20-fintech-dev-role-vm]
+aws_iam_role.vm: Destruction complete after 0s
+aws_security_group.app: Destroying... [id=sg-a5419d03050e6e8ed]
+aws_security_group.app: Destruction complete after 0s
+aws_security_group.bastion: Destroying... [id=sg-555d2b86118fcc1b0]
+aws_nat_gateway.this: Still destroying... [id=nat-286d1f3b75253eb0a, 20s elapsed]
+aws_security_group.bastion: Destruction complete after 0s
+aws_nat_gateway.this: Destruction complete after 20s
+aws_internet_gateway.this: Destroying... [id=igw-b9139eff7f3fc7555]
+aws_subnet.public: Destroying... [id=subnet-97a02ce27cd44dbd1]
+aws_eip.nat: Destroying... [id=eipalloc-072a3e371aa642ff8]
+aws_eip.nat: Destruction complete after 0s
+aws_subnet.public: Destruction complete after 0s
+aws_internet_gateway.this: Destruction complete after 0s
+aws_vpc.this: Destroying... [id=vpc-cd243c89116bdfe72]
+aws_vpc.this: Destruction complete after 0s
+
+Destroy complete! Resources: 29 destroyed.

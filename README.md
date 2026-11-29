@@ -11,7 +11,7 @@
 | [Task1](Task1/) | Целевая архитектура и приоритизация проблем | [диаграмма контейнеров C4 с метками сценариев S1…S6](Task1/Future2_0_C4_container_to-be-1-container.png); [реестр проблем P-01…P-14](Task1/02-problems.md); [MoSCoW и матрица Эйзенхауэра](Task1/03-prioritization.md) |
 | [Task2](Task2/) | Разделение на домены и потоки данных | [карта доменов (context map)](Task2/Future2_0_domain_map-1-domain-map.png); DFD: [уровень 0](Task2/Future2_0_DFD-1-0-level0.png) и четыре сценария; [обоснование](Task2/README.md) |
 | [Task3](Task3/) | Технологический радар и роадмап | [радар](Task3/Future2_0_tech_radar-1-radar.png) и [реестр](Task3/01-tech-radar.md); [роадмап на 12 месяцев](Task3/Future2_0_roadmap-1-roadmap.png) и [этапы с ресурсами](Task3/02-roadmap.md); [обоснование](Task3/03-justification.md) |
-| [Task4](Task4/) | Облачная инфраструктура: IaaS и Terraform | [диаграмма автоматизации развёртывания](Task4/diagram.png); `main.tf`, `variables.tf`, `outputs.tf`, `terraform.tfvars`; [результат plan](Task4/plan.png); [justification.md](Task4/justification.md) |
+| [Task4](Task4/) | Облачная инфраструктура: IaaS и Terraform | [диаграмма автоматизации развёртывания](Task4/diagram.png); `main.tf`, `variables.tf`, `outputs.tf`, `terraform.tfvars`; [plan в Yandex Cloud](Task4/plan.png); [apply в LocalStack](Task4/localstack/apply.png); [justification.md](Task4/justification.md) |
 
 В каждой директории есть `README.md` с составом, допущениями и встроенными изображениями диаграмм.
 

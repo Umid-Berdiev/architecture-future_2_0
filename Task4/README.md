@@ -12,7 +12,8 @@
 | `terraform.tfvars` | значения для среды dev домена финтеха |
 | [`justification.md`](justification.md) | обоснование выбора ресурсов и параметров, декларативного подхода и IaC |
 | [`plan.png`](plan.png), `plan.log` | результат `terraform init`, `validate` и `plan`: 17 ресурсов к созданию (полный вывод — в `plan.log`) |
-| [`apply-attempt.png`](apply-attempt.png), `apply-attempt.log`, `destroy.log` | попытка `terraform apply` и последующий `destroy` — см. раздел «Статус проверки» |
+| [`apply-attempt.png`](apply-attempt.png), `apply-attempt.log`, `destroy.log` | попытка `terraform apply` в Yandex Cloud и последующий `destroy` — см. раздел «Статус проверки» |
+| [`localstack/`](localstack/README.md) | **та же landing zone на AWS-провайдере, применённая к локальному эмулятору LocalStack**: [`apply.png`](localstack/apply.png) — `Apply complete! Resources: 29 added`; своя диаграмма, конфигурация и логи |
 | `.terraform.lock.hcl` | зафиксированные версии и контрольные суммы провайдеров |
 
 Разворачивается landing zone одного домена «Будущего 2.0» в Yandex Cloud — тот «IaC-шаблон домена», который
@@ -67,5 +68,7 @@
 Причина остановки `apply` — не конфигурация, а платёжный аккаунт: он привязан к облаку, но не активирован
 (Billing API: `active: false`, `balance: 0`), а учебный аккаунт не позволял внести предоплату на момент сдачи.
 Роль `resource-manager.clouds.owner` у оператора есть, бесплатные ресурсы создались, план полный.
-Скриншот успешного `apply` будет добавлен после активации платёжного аккаунта — для этого достаточно
-повторить шаг 3 из раздела «Как запустить»: план снова покажет те же 17 ресурсов.
+Чтобы полный цикл `apply → destroy` всё же был продемонстрирован, та же архитектура описана AWS-провайдером и
+применена к локальному эмулятору LocalStack — см. [`localstack/`](localstack/README.md):
+`Apply complete! Resources: 29 added`, затем `Destroy complete!`. Скриншот `apply` в Yandex Cloud будет добавлен
+после активации платёжного аккаунта — достаточно повторить шаг 3 из раздела «Как запустить».

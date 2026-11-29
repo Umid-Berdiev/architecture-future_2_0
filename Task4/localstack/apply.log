@@ -1,0 +1,110 @@
+$ terraform apply lab.tfplan
+random_id.bucket: Creating...
+random_id.bucket: Creation complete after 0s [id=mlCD]
+aws_key_pair.admin: Creating...
+aws_iam_role.vm: Creating...
+aws_ebs_volume.data: Creating...
+aws_vpc.this: Creating...
+aws_eip.nat: Creating...
+aws_s3_bucket.raw: Creating...
+aws_eip.nat: Creation complete after 0s [id=eipalloc-072a3e371aa642ff8]
+aws_key_pair.admin: Creation complete after 0s [id=future20-fintech-dev-admin]
+aws_vpc.this: Creation complete after 0s [id=vpc-cd243c89116bdfe72]
+aws_internet_gateway.this: Creating...
+aws_subnet.public: Creating...
+aws_subnet.private["eu-central-1a"]: Creating...
+aws_subnet.private["eu-central-1b"]: Creating...
+aws_security_group.bastion: Creating...
+aws_subnet.private["eu-central-1a"]: Creation complete after 0s [id=subnet-c901c74d23d4bd0df]
+aws_internet_gateway.this: Creation complete after 0s [id=igw-b9139eff7f3fc7555]
+aws_subnet.private["eu-central-1b"]: Creation complete after 0s [id=subnet-dfd16163f58a33259]
+aws_route_table.public: Creating...
+aws_iam_role.vm: Creation complete after 0s [id=future20-fintech-dev-role-vm]
+aws_iam_instance_profile.vm: Creating...
+aws_s3_bucket.raw: Creation complete after 0s [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_iam_role_policy.vm_bucket: Creating...
+aws_s3_bucket_public_access_block.raw: Creating...
+aws_s3_bucket_versioning.raw: Creating...
+aws_iam_role_policy.vm_bucket: Creation complete after 0s [id=future20-fintech-dev-role-vm:future20-fintech-dev-policy-lakehouse-raw]
+aws_s3_bucket_public_access_block.raw: Creation complete after 0s [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_security_group.bastion: Creation complete after 0s [id=sg-555d2b86118fcc1b0]
+aws_route_table.public: Creation complete after 0s [id=rtb-6041cc224c86803c5]
+aws_security_group.app: Creating...
+aws_security_group.app: Creation complete after 1s [id=sg-a5419d03050e6e8ed]
+aws_security_group.data: Creating...
+aws_security_group.data: Creation complete after 0s [id=sg-779536761255e8c0e]
+aws_s3_bucket_versioning.raw: Creation complete after 2s [id=future20-fintech-dev-lakehouse-raw-9a5083]
+aws_iam_instance_profile.vm: Creation complete after 6s [id=future20-fintech-dev-profile-vm]
+aws_instance.data: Creating...
+aws_instance.app[1]: Creating...
+aws_instance.app[0]: Creating...
+aws_ebs_volume.data: Still creating... [10s elapsed]
+aws_ebs_volume.data: Creation complete after 10s [id=vol-8c0fa50cceecb61fb]
+aws_subnet.public: Still creating... [10s elapsed]
+aws_subnet.public: Creation complete after 10s [id=subnet-97a02ce27cd44dbd1]
+aws_route_table_association.public: Creating...
+aws_nat_gateway.this: Creating...
+aws_instance.bastion: Creating...
+aws_route_table_association.public: Creation complete after 0s [id=rtbassoc-5d1a199b60e78fab9]
+aws_nat_gateway.this: Creation complete after 0s [id=nat-286d1f3b75253eb0a]
+aws_route_table.private: Creating...
+aws_route_table.private: Creation complete after 1s [id=rtb-ca10b013904efb0f3]
+aws_route_table_association.private["eu-central-1b"]: Creating...
+aws_route_table_association.private["eu-central-1a"]: Creating...
+aws_route_table_association.private["eu-central-1a"]: Creation complete after 0s [id=rtbassoc-0a2ca86effd1aa48b]
+aws_route_table_association.private["eu-central-1b"]: Creation complete after 0s [id=rtbassoc-f24f0dae01e36278f]
+aws_instance.data: Still creating... [10s elapsed]
+aws_instance.app[1]: Still creating... [10s elapsed]
+aws_instance.app[0]: Still creating... [10s elapsed]
+aws_instance.app[0]: Creation complete after 10s [id=i-b5a334ed9d08218b8]
+aws_instance.data: Creation complete after 10s [id=i-3981409e12a649a6f]
+aws_instance.app[1]: Creation complete after 10s [id=i-3736afc680b02d664]
+aws_volume_attachment.data: Creating...
+aws_instance.bastion: Still creating... [10s elapsed]
+aws_instance.bastion: Creation complete after 10s [id=i-10a3ed986b8751831]
+aws_volume_attachment.data: Still creating... [10s elapsed]
+aws_volume_attachment.data: Still creating... [20s elapsed]
+aws_volume_attachment.data: Creation complete after 20s [id=vai-927812154]
+
+Apply complete! Resources: 29 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+app_private_ips = [
+  "10.10.1.5",
+  "10.10.2.4",
+]
+bastion_public_ip = "54.214.163.209"
+data_private_ip = "10.10.1.4"
+data_volume_id = "vol-8c0fa50cceecb61fb"
+instance_profile = "future20-fintech-dev-profile-vm"
+lakehouse_bucket = "future20-fintech-dev-lakehouse-raw-9a5083"
+nat_gateway_id = "nat-286d1f3b75253eb0a"
+nat_public_ip = "127.66.167.33"
+private_subnet_ids = {
+  "eu-central-1a" = "subnet-c901c74d23d4bd0df"
+  "eu-central-1b" = "subnet-dfd16163f58a33259"
+}
+public_subnet_id = "subnet-97a02ce27cd44dbd1"
+ssh_via_bastion = "ssh -J ubuntu@54.214.163.209 ubuntu@10.10.1.4"
+vpc_id = "vpc-cd243c89116bdfe72"
+
+$ terraform output
+app_private_ips = [
+  "10.10.1.5",
+  "10.10.2.4",
+]
+bastion_public_ip = "54.214.163.209"
+data_private_ip = "10.10.1.4"
+data_volume_id = "vol-8c0fa50cceecb61fb"
+instance_profile = "future20-fintech-dev-profile-vm"
+lakehouse_bucket = "future20-fintech-dev-lakehouse-raw-9a5083"
+nat_gateway_id = "nat-286d1f3b75253eb0a"
+nat_public_ip = "127.66.167.33"
+private_subnet_ids = {
+  "eu-central-1a" = "subnet-c901c74d23d4bd0df"
+  "eu-central-1b" = "subnet-dfd16163f58a33259"
+}
+public_subnet_id = "subnet-97a02ce27cd44dbd1"
+ssh_via_bastion = "ssh -J ubuntu@54.214.163.209 ubuntu@10.10.1.4"
+vpc_id = "vpc-cd243c89116bdfe72"
